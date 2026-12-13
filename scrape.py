@@ -33,20 +33,36 @@ FEEDS = [
     ("SB.SB", "https://sb.sb/go/trade/atom.xml"),
 ]
 
-# 真优惠关键词（标题/正文出现任一才保留）
+# 核心产品词：标题/正文必须命中其一，才算 VPS/主机类优惠（防止 NAS 评测、API 额度等混入）
+CORE_PRODUCT = [
+    "vps", "kvm", "vds", "openvz", "lxc", "docker app",
+    "cloud server", "cloud vps", "云服务器", "云主机", "云服",
+    "dedicated", "dedi", "独服", "独立服务器", "xeon", "epyc",
+    "ryzen server", "bare metal",
+]
+# 优惠信号词（辅助判定，不单独作为保留依据）
 DEAL_HINTS = [
-    "vps", "kvm", "vm", "优惠", "促销", "特价", "折扣", "sale", "deal",
-    "off", "discount", "$", "€", "元/年", "year", "month", "/yr", "/mo",
+    "优惠", "促销", "特价", "折扣", "sale", "deal", "discount", "off",
+    "from $", "from €", "/yr", "/mo", "year", "month", "元/年", "元/月",
     "nvme", "ssd", "ram", "memory", "core", "cpu", "bandwidth", "流量",
-    "补货", "restock", "black friday", "cyber monday", "giveaway",
+    "补货", "restock", "black friday", "cyber monday", "flash", "special",
 ]
-# 噪声关键词（命中则丢弃）
+# 噪声关键词（命中则丢弃，标题优先判定）
 NOISE_HINTS = [
-    "interview", "采访", "ceo", "book", "训练 ai", "my book",
-    "tutorial", "教程", "giveaway result", "中奖", "抽奖结果",
+    "interview", "采访", "ceo", "review", "评测", "测评", "my book", "book",
+    "tutorial", "教程", "nas", "ddos", "mitigation", "api key", "api 额度",
+    "win an", "win a ", "giveaway has started", "抽奖结果", "中奖",
+    "域名交易", "域名出售", "contest",
 ]
+# 中文交易源的个人转让特征（命中则丢弃，避开"出账号/期货/50出"这类转卖诈骗）
+RESALE_RE = re.compile(r"^\s*(?:【?\d+[^】]*出|出|收|转|求购|收购|wts|wtt|打包出)|\d+\s*出", re.I)
 
-PRICE_RE = re.compile(r"(?:US\$|\$|€|£|¥|RMB|人民币)\s*(\d+(?:[.,]\d+)?)")
+# 价格提取：优先"起始价"句式，再周期价，最后兜底；币种保留在原文里供展示
+PRICE_PATTERNS = [
+    re.compile(r"(?:from|starting(?:\s+at)?|starts?\s+at|低至|起)\s*(?:US\$|\$|€|£|¥|RMB|人民币)\s*(\d+(?:[.,]\d+)?)", re.I),
+    re.compile(r"(?:US\$|\$|€|£|¥|RMB|人民币)\s*(\d+(?:[.,]\d+)?)\s*(?:/|-)?\s*(?:yr|year|mo|month|年|月)\b", re.I),
+    re.compile(r"(?:US\$|\$|€|£|¥|RMB|人民币)\s*(\d+(?:[.,]\d+)?)"),
+]
 SPEC_PATTERNS = [
     re.compile(r"(\d+)\s*(?:gb|g)\s*(?:ram|memory|内存)", re.I),
     re.compile(r"(\d+)\s*v?cpu", re.I),
@@ -85,15 +101,33 @@ def parse_date(s):
         return None
 
 
-def extract_price(text):
-    m = PRICE_RE.search(text)
-    if not m:
-        return None
-    val = m.group(1).replace(",", ".")
-    try:
-        return float(val)
-    except ValueError:
-        return None
+def _strip_prize(text):
+    """剔除 giveaway/win/prize 相关的句子，避免把奖品金额当成售价。"""
+    return re.sub(r"(?i)(win|giveaway|prize|抽奖|中奖|winner)[^.!。！]{0,120}[.!。！]?", " ", text)
+
+
+def extract_price(title, body):
+    """返回 (数值, 原文带币种)。优先起始价 → 周期价 → 兜底。"""
+    text = _strip_prize(f"{title} {body}")
+    for pat in PRICE_PATTERNS:
+        m = pat.search(text)
+        if not m:
+            continue
+        try:
+            val = float(m.group(1).replace(",", "."))
+        except ValueError:
+            continue
+        return val, m.group(0).strip()
+    return None, None
+
+
+def classify_kind(text):
+    t = text.lower()
+    if any(k in t for k in ["vps", "kvm", "vds", "openvz", "lxc", "云服务器", "云主机", "docker"]):
+        return "vps"
+    if any(k in t for k in ["dedicated", "xeon", "epyc", "独服", "独立服务器", "bare metal"]):
+        return "dedicated"
+    return "other"
 
 
 def extract_specs(text):
@@ -112,11 +146,25 @@ def extract_specs(text):
     return out[:8]
 
 
-def is_deal(title, body):
-    text = (title + " " + body).lower()
-    if any(h in text for h in NOISE_HINTS):
+RESALE_SOURCES = {"SB.SB", "NodeSeek"}  # 只对中文交易源套用转卖过滤
+
+
+def is_deal(name, title, body):
+    text = f"{title} {body}".lower()
+    # 1. 必须有核心产品词（VPS/云服务器/独服等）
+    has_product = any(k in text for k in CORE_PRODUCT)
+    # 中文交易源里"云"单字基本即指云主机，放宽这一条
+    if name in RESALE_SOURCES and "云" in text:
+        has_product = True
+    if not has_product:
         return False
-    return any(h in text for h in DEAL_HINTS)
+    # 2. 噪声词命中则丢弃
+    if any(n in text for n in NOISE_HINTS):
+        return False
+    # 3. 中文交易源：排除个人转让/期货（标题命中转卖特征）
+    if name in RESALE_SOURCES and RESALE_RE.search(title):
+        return False
+    return True
 
 
 def parse_feed(name, raw):
@@ -165,16 +213,19 @@ def parse_feed(name, raw):
         dt = parse_date(date_s)
         if dt and dt < cutoff:
             continue
-        if not is_deal(title, body):
+        if not is_deal(name, title, body):
             continue
         specs = extract_specs(body or title)
-        if not specs and extract_price(body or title) is None:
+        price, price_text = extract_price(title, body)
+        if not specs and price is None:
             continue
         out.append({
             "source": name,
             "title": title,
             "url": link,
-            "price": extract_price(body or title),
+            "price": price,
+            "price_text": price_text,
+            "kind": classify_kind(title),
             "specs": specs,
             "published": dt.isoformat() if dt else None,
             "snippet": (body or "")[:300],
