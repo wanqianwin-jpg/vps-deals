@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPS 优惠雷达</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --text: #1a1d21;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --price: #dc2626;
+    --shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 24px 16px 60px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header h1 { font-size: 26px; font-weight: 700; letter-spacing: -.5px; }
+  header .sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .stats {
+    display: flex; gap: 18px; flex-wrap: wrap;
+    margin: 18px 0 20px; font-size: 13px; color: var(--muted);
+  }
+  .stats b { color: var(--text); font-size: 15px; }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 12px 14px; box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .toolbar input[type=text] {
+    flex: 1; min-width: 180px; padding: 8px 12px;
+    border: 1px solid var(--border); border-radius: 8px;
+    font-size: 14px; outline: none;
+  }
+  .toolbar input[type=text]:focus { border-color: var(--accent); }
+  select {
+    padding: 8px 10px; border: 1px solid var(--border);
+    border-radius: 8px; font-size: 14px; background: #fff; outline: none;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    padding: 5px 11px; border: 1px solid var(--border); border-radius: 999px;
+    font-size: 12px; cursor: pointer; background: #fff; color: var(--muted);
+    user-select: none; transition: .15s;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .deal {
+    display: block; background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 14px 16px; margin-bottom: 10px;
+    text-decoration: none; color: inherit; box-shadow: var(--shadow);
+    transition: transform .12s, box-shadow .12s, border-color .12s;
+  }
+  .deal:hover {
+    transform: translateY(-1px); border-color: #c7d2fe;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+  }
+  .deal-top { display: flex; gap: 12px; align-items: baseline; }
+  .price {
+    flex: 0 0 auto; color: var(--price); font-weight: 700;
+    font-size: 15px; white-space: nowrap;
+  }
+  .title { font-size: 14.5px; font-weight: 600; line-height: 1.45; }
+  .deal-meta {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    margin-top: 9px; font-size: 12px; color: var(--muted);
+  }
+  .tag {
+    padding: 2px 8px; border-radius: 6px; background: var(--accent-soft);
+    color: var(--accent); font-size: 11px; font-weight: 500;
+  }
+  .tag.kind-dedicated { background: #fef3c7; color: #b45309; }
+  .tag.kind-other { background: #f3f4f6; color: #4b5563; }
+  .spec { color: #374151; }
+  .empty {
+    text-align: center; color: var(--muted); padding: 50px 20px;
+    font-size: 14px;
+  }
+  footer {
+    margin-top: 28px; text-align: center; color: var(--muted);
+    font-size: 12px; line-height: 1.8;
+  }
+  .loading { text-align: center; color: var(--muted); padding: 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>VPS 优惠雷达</h1>
+    <div class="sub">聚合 LowEndTalk / LowEndBox / NodeSeek / SB.SB 的优惠信息 · 每 6 小时更新</div>
+  </header>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="toolbar">
+    <input type="text" id="q" placeholder="搜索厂商 / 配置 / 关键词…" autocomplete="off">
+    <div class="chips" id="srcChips"></div>
+    <select id="sort">
+      <option value="time">按时间</option>
+      <option value="price">按价格</option>
+    </select>
+  </div>
+
+  <div id="list"><div class="loading">加载中…</div></div>
+
+  <footer>
+    数据由 GitHub Actions 自动抓取，仅供信息聚合参考。<br>
+    价格与库存以原帖商家说明为准，购买前请自行核实。点击条目跳转原帖。
+  </footer>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+let DATA = [];
+let activeSrc = 'ALL';
+
+function fmtTime(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const diff = (Date.now() - d.getTime()) / 1000;
+  if (diff < 3600) return Math.max(1, Math.floor(diff/60)) + ' 分钟前';
+  if (diff < 86400) return Math.floor(diff/3600) + ' 小时前';
+  return Math.floor(diff/86400) + ' 天前';
+}
+
+function esc(s) {
+  const el = document.createElement('span');
+  el.textContent = s == null ? '' : String(s);
+  return el.innerHTML;
+}
+
+function renderChips() {
+  const sources = ['ALL', ...new Set(DATA.map(d => d.source))];
+  $('#srcChips').innerHTML = sources.map(s =>
+    `<span class="chip ${s===activeSrc?'on':''}" data-src="${esc(s)}">${s==='ALL'?'全部':esc(s)}</span>`
+  ).join('');
+  $('#srcChips').querySelectorAll('.chip').forEach(c => {
+    c.onclick = () => { activeSrc = c.dataset.src; renderChips(); render(); };
+  });
+}
+
+function render() {
+  const q = $('#q').value.trim().toLowerCase();
+  let items = DATA.filter(d => {
+    if (activeSrc !== 'ALL' && d.source !== activeSrc) return false;
+    if (!q) return true;
+    const hay = (d.title + ' ' + (d.specs||[]).join(' ') + ' ' + (d.snippet||'')).toLowerCase();
+    return hay.includes(q);
+  });
+
+  const sort = $('#sort').value;
+  items.sort((a,b) => {
+    if (sort === 'price') {
+      const pa = a.price==null?Infinity:a.price, pb = b.price==null?Infinity:b.price;
+      return pa - pb;
+    }
+    return new Date(b.published||0) - new Date(a.published||0);
+  });
+
+  if (!items.length) {
+    $('#list').innerHTML = '<div class="empty">没有匹配的优惠</div>';
+    return;
+  }
+
+  $('#list').innerHTML = items.map(d => {
+    const price = d.price_text || (d.price!=null ? '$'+d.price : '—');
+    const specs = (d.specs||[]).slice(0,5).map(s=>`<span class="spec">${esc(s)}</span>`).join(' · ');
+    const kind = d.kind || 'other';
+    const kindLabel = {vps:'VPS', dedicated:'独服', other:'其他'}[kind] || kind;
+    return `<a class="deal" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">
+      <div class="deal-top">
+        <span class="price">${esc(price)}</span>
+        <span class="title">${esc(d.title)}</span>
+      </div>
+      <div class="deal-meta">
+        <span class="tag">${esc(d.source)}</span>
+        <span class="tag kind-${esc(kind)}">${esc(kindLabel)}</span>
+        ${specs}
+        <span style="margin-left:auto">${fmtTime(d.published)}</span>
+      </div>
+    </a>`;
+  }).join('');
+}
+
+function renderStats() {
+  const total = DATA.length;
+  const sources = new Set(DATA.map(d=>d.source)).size;
+  const up = document.querySelector('#dataUpdated')?.textContent;
+  $('#stats').innerHTML =
+    `<div>共 <b>${total}</b> 条优惠</div>
+     <div>来源 <b>${sources}</b> 个</div>
+     <div>更新 <b>${window._updated ? fmtTime(window._updated) : '—'}</b></div>`;
+}
+
+fetch('deals.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    DATA = d.deals || [];
+    window._updated = d.updated_at;
+    renderStats();
+    renderChips();
+    render();
+  })
+  .catch(e => {
+    $('#list').innerHTML = '<div class="empty">数据加载失败，请稍后刷新</div>';
+    console.error(e);
+  });
+
+$('#q').addEventListener('input', render);
+$('#sort').addEventListener('change', render);
+</script>
+</body>
+</html>
