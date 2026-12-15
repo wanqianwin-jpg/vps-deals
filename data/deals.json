@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-14T07:26:07.449998+00:00",
-  "count": 36,
+  "updated_at": "2026-12-15T09:38:28.114409+00:00",
+  "count": 32,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "ST-Hosting | Frankfurt KVM | 8 GB RAM, 50 GB NVMe | €49/yr recurring excl. VAT | 10× 1-year giveaway",
+      "url": "https://lowendtalk.com/discussion/225045/st-hosting-frankfurt-kvm-8-gb-ram-50-gb-nvme-49-yr-recurring-excl-vat-10-1-year-giveaway",
+      "price": 49.0,
+      "price_text": "€49/yr",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-14T17:01:47+00:00",
+      "snippet": "Hi LowEndTalk, we’re releasing 100 KVM VPS at firstcolo in Frankfurt, Germany for €49/year excluding VAT, with the same base price at every renewal. One VPS purchase per customer. We’re also giving away ten VPS of the same configuration, each free for 12 months. Giveaway Reply once to this thread to"
+    },
+    {
+      "source": "LowEndBox",
+      "title": "I Heard a Rumor About Godlike.Host – Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away!",
+      "url": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
+      "price": 1.83,
+      "price_text": "$1.83/Month",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-14T12:00:28+00:00",
+      "snippet": "Godlike.Host is back with some great pricing for our readers. You'll need our special coupon code to get these deals! And be aware: they're going away soon! The post I Heard a Rumor About Godlike.Host – Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away! appeared first on LowEndBox ."
+    },
     {
       "source": "LowEndTalk",
       "title": "[US - Dallas] PrivateByte End-of-Year Sale | Unmetered KVM from $1.99/mo or $18.99/yr | +1 Mo Free",
@@ -333,85 +355,15 @@
       "snippet": "🎄 December to Remember Black Friday is over, so we keep Day 1 light. This December we post a new deal every day, priced so you can grab one without thinking twice. Check back daily. Each deal is limited to 10 per location and stays up while stock lasts. 🎁 Day 1 * 1 vCPU, 2 GB RAM * 40 GB NVMe at 15,"
     },
     {
-      "source": "LowEndTalk",
-      "title": "[IonSwitch] CYBER MONDAY | $7/yr VPS | $35/yr 1TB VPS | $39/m Bare Metal | $45/m Colo | US-WEST",
-      "url": "https://lowendtalk.com/discussion/224275/ionswitch-cyber-monday-7-yr-vps-35-yr-1tb-vps-39-m-bare-metal-45-m-colo-us-west",
-      "price": 7.0,
-      "price_text": "from $7",
-      "kind": "vps",
-      "specs": [
-        "10Gbps"
-      ],
-      "published": "2026-11-30T21:18:45+00:00",
-      "snippet": "Hello LowEndTalk! The IonSwitch Black Friday promos are back for Cyber Monday: Spokane, WA Metro cloud VPS from $7/yr, storage VPS from $35/yr, bare metal dedicated servers from $39/m, and 10Gbps colocation from $45/m, from our fully owned and operated datacenter. 400+ Gbps of network capacity, with"
-    },
-    {
-      "source": "LowEndBox",
-      "title": "[CYBER MONDAY] CloudServer’s Dollar-a-Month VPS Deals in LA and NY are Still Available…But For How Much Longer?!?",
-      "url": "https://lowendbox.com/blog/cyber-monday-cloudservers-dollar-a-month-vps-deals-in-la-and-ny-are-still-available-but-for-how-much-longer/",
-      "price": 11.99,
-      "price_text": "$11.99/year",
+      "source": "SB.SB",
+      "title": "VMRack L3.VPS.1C2G.Base 美国洛杉矶 1 核 2GB/20GB 三网精品",
+      "url": "https://sb.sb/t/28083/",
+      "price": 650.0,
+      "price_text": "¥650",
       "kind": "vps",
       "specs": [],
-      "published": "2026-11-30T20:00:57+00:00",
-      "snippet": "CloudServer is digging deep to offer great value this Black Friday! Get a 1GB VPS for only $11.99/year on annual contract! 2GB and 4GB are also available...spoiler alert: they're also dirt cheap! The post [CYBER MONDAY] CloudServer’s Dollar-a-Month VPS Deals in LA and NY are Still Available…But For "
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "DeluxHost | Cyber Monday IS HERE | 4 NEW VPS Series | From €5/year | Ryzen 7950X & Intel Xeon | NL",
-      "url": "https://lowendtalk.com/discussion/224264/deluxhost-cyber-monday-is-here-4-new-vps-series-from-5-year-ryzen-7950x-intel-xeon-nl",
-      "price": 5.0,
-      "price_text": "From €5",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-11-30T20:00:06+00:00",
-      "snippet": "Hello LET! 👋 A little later than expected, but here we are! We originally planned to launch our main offers during Black Friday, but things didn't quite go as planned and we ultimately decided not to release them. However, we didn't want to miss the occasion entirely, so we're bringing everything to"
-    },
-    {
-      "source": "LowEndBox",
-      "title": "[CYBER MONDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
-      "url": "https://lowendbox.com/blog/cyber-monday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too/",
-      "price": 18.0,
-      "price_text": "$18/Year",
-      "kind": "other",
-      "specs": [],
-      "published": "2026-11-30T17:00:32+00:00",
-      "snippet": "Black Friday keeps on rolling and if you've been waiting for a deep value, then HostSailor is here for you! They're offering 70% OFF AMD EPYC NVMe VPS plans on semi-annual and annual billing. You can get a 1GB VPS for less than $18/year! Whether you're running websites, applications, development env"
-    },
-    {
-      "source": "LowEndBox",
-      "title": "[CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways!",
-      "url": "https://lowendbox.com/blog/cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways/",
-      "price": 15.98,
-      "price_text": "from $15.98",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-11-30T15:00:13+00:00",
-      "snippet": "RackNerd's amazing offers - and giveaways - from Black Friday are still available. Don't miss out! The post [CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways! appeared first on LowEndBox ."
-    },
-    {
-      "source": "LowEndBox",
-      "title": "[CYBER MONDAY] HostNamaste Cyber Monday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
-      "url": "https://lowendbox.com/blog/cyber-monday-hostnamaste-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
-      "price": 14.99,
-      "price_text": "from $14.99",
-      "kind": "vps",
-      "specs": [
-        "1GB RAM"
-      ],
-      "published": "2026-11-30T14:00:38+00:00",
-      "snippet": "If you didn't jump on HostNamaste's Black Friday offerings, I have great news for you...they're still available for Cyber Monday! HostNamaste is celebrating with special yearly deals on KVM VPS, Linux & Windows Shared Hosting, and Linux & Windows Reseller Hosting. The post [CYBER MONDAY] HostNamaste"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "RAVNIX | Black Friday and Cyber Monday Deals | Starting at $49/yr for High Performance VPS and VDS",
-      "url": "https://lowendtalk.com/discussion/224211/ravnix-black-friday-and-cyber-monday-deals-starting-at-49-yr-for-high-performance-vps-and-vds",
-      "price": 49.0,
-      "price_text": "Starting at $49",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-11-30T08:16:34+00:00",
-      "snippet": "Hey everyone! 👋 We've got a new round of annual deals out of Atlanta. There are two new AMD EPYC lines this time (NVMe VPS and dedicated-core VDS), and we've restocked the Black Friday plans for anyone who missed them. Also, our new customer hub is live at hub.ravnix.io. Ordering, billing, and servi"
+      "published": null,
+      "snippet": "厂商：VMRack 套餐：L3.VPS.1C2G.Base 机房：美国洛杉矶 配置：1 核 / 2GB / 20GB，流量 1000GB/月，带宽 500Mbps 线路：三网精品 CN2 GIA / 9929 / CMIN2，IP 段 38.64.57.x，IP 正常 售价：¥650 总价；续费 $49/年同价；到期 2027-04-11 交付：官方 PUSH，过户免费；中介：可选认证中介，中介费"
     },
     {
       "source": "SB.SB",
