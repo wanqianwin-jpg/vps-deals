@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-15T09:38:28.114409+00:00",
-  "count": 32,
+  "updated_at": "2026-12-16T05:39:06.901075+00:00",
+  "count": 31,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "CubePath | NEW Spot VPS – Up to 60% OFF | 2 GB RAM from ~$3.12/mo with IPv4 | US & EU",
+      "url": "https://lowendtalk.com/discussion/225071/cubepath-new-spot-vps-up-to-60-off-2-gb-ram-from-3-12-mo-with-ipv4-us-eu",
+      "price": 3.12,
+      "price_text": "$3.12/mo",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-15T11:17:46+00:00",
+      "snippet": "Hey LowEndTalk community! We've just launched Spot Instances at CubePath, offering the same General Purpose VPS resources at up to 60% less than our standard compute prices. Looking to reduce infrastructure costs for development, testing, CI/CD pipelines or batch processing? Spot Instances might be "
+    },
     {
       "source": "LowEndTalk",
       "title": "ST-Hosting | Frankfurt KVM | 8 GB RAM, 50 GB NVMe | €49/yr recurring excl. VAT | 10× 1-year giveaway",
@@ -264,20 +275,6 @@
       "snippet": "Big racks. Cheap thrills. Get your stack up. We’ll keep it up all night. Meet Dock Me Long Time—a deeply unserious name for Cloud Apps hosting from Caliber Node. Pick your pleasure Plan RAM PriceThe Quickie 1 GB $5/yearFull Frontal Deployment 2 GB $10/yearAll Night Long 4 GB $30/yearThe Full Load 8 "
     },
     {
-      "source": "LowEndTalk",
-      "title": "Finland KVM VPS | 2 vCPU, 1.5GB RAM, 25GB NVMe, Unmetered 1Gbps | €8.42/mo (~$9.73) | No KYC, XMR",
-      "url": "https://lowendtalk.com/discussion/224538/finland-kvm-vps-2-vcpu-1-5gb-ram-25gb-nvme-unmetered-1gbps-8-42-mo-9-73-no-kyc-xmr",
-      "price": 8.42,
-      "price_text": "€8.42/mo",
-      "kind": "vps",
-      "specs": [
-        "2 vCPU",
-        "25 GB NVMe"
-      ],
-      "published": "2026-12-04T15:04:19+00:00",
-      "snippet": "Finland KVM VPS from Packetra, with two locations to choose from at checkout: Turku on our own hardware, or Helsinki. Cloud VPS #1, Finland Spec DetailCPU 2 vCPURAM 1.5 GBStorage 25 GB NVMe SSDPort 1 Gbit/sBandwidth Unmetered, fair-use benchmark around 15 TB/monthVirtualization KVM (Proxmox VE)IPv4 "
-    },
-    {
       "source": "LowEndBox",
       "title": "HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY! Big Bandwidth, Too!",
       "url": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
@@ -338,21 +335,6 @@
       "specs": [],
       "published": "2026-12-02T08:24:20+00:00",
       "snippet": "Hello LET users, Christmas is almost here, and so is our biggest giveaway yet! This time we're giving away $100, split among 10 lucky winners ($10 each). To participate, simply comment anything on this post. Winners will be announced on 25th December. Good luck! One entry per person. Winners will be"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "D4 Networks, December to Remember, KVM from 28 USD a year, a new deal every day (NYC, Dallas, AMS)",
-      "url": "https://lowendtalk.com/discussion/224365/d4-networks-december-to-remember-kvm-from-28-usd-a-year-a-new-deal-every-day-nyc-dallas-ams",
-      "price": null,
-      "price_text": null,
-      "kind": "vps",
-      "specs": [
-        "2 GB RAM",
-        "1 vCPU",
-        "40 GB NVMe"
-      ],
-      "published": "2026-12-01T23:56:04+00:00",
-      "snippet": "🎄 December to Remember Black Friday is over, so we keep Day 1 light. This December we post a new deal every day, priced so you can grab one without thinking twice. Check back daily. Each deal is limited to 10 per location and stays up while stock lasts. 🎁 Day 1 * 1 vCPU, 2 GB RAM * 40 GB NVMe at 15,"
     },
     {
       "source": "SB.SB",
