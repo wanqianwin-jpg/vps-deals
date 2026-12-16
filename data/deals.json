@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16T05:39:06.901075+00:00",
+  "updated_at": "2026-12-16T16:48:01.832226+00:00",
   "count": 31,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "Tencent Cloud Lighthouse | Singapore 2 vCPU, 2 GB RAM VPS | US$35.40 first year with code",
+      "url": "https://lowendtalk.com/discussion/225096/tencent-cloud-lighthouse-singapore-2-vcpu-2-gb-ram-vps-us-35-40-first-year-with-code",
+      "price": 35.4,
+      "price_text": "US$35.40",
+      "kind": "vps",
+      "specs": [
+        "2 GB RAM",
+        "2 vCPU",
+        "40 GB SSD"
+      ],
+      "published": "2026-12-16T09:10:55+00:00",
+      "snippet": "Hi LET, I work at Tencent Cloud. Our Singapore Lighthouse Linux Starter plan costs US$50.40 for 12 months prepaid. The XMS27NY50FORUM voucher takes US$15 off an eligible order, bringing the first year to US$35.40 before any applicable taxes. What you get in Singapore * 2 vCPUs (KVM), 2 GB RAM and a "
+    },
     {
       "source": "LowEndTalk",
       "title": "CubePath | NEW Spot VPS – Up to 60% OFF | 2 GB RAM from ~$3.12/mo with IPv4 | US & EU",
@@ -324,17 +339,6 @@
       "specs": [],
       "published": "2026-12-03T15:36:50+00:00",
       "snippet": "Hi LET, 50% off your first payment — monthly, yearly or longer. Use code LEB50 at checkout. We're Godlike.host (Godlike Digital Solutions SRL, Romania). We run VPS and game server hosting, and we picked two high-clock AMD CPUs for this offer: ⚡ Nitro — AMD EPYC 75F3 Solid all-rounder: websites, bots"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "$12/Year EPYC VPS in Frankfurt + $100 Christmas Giveaway (10 Winners) – Servitro",
-      "url": "https://lowendtalk.com/discussion/224384/12-year-epyc-vps-in-frankfurt-100-christmas-giveaway-10-winners-servitro",
-      "price": 12.0,
-      "price_text": "$12/Year",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-02T08:24:20+00:00",
-      "snippet": "Hello LET users, Christmas is almost here, and so is our biggest giveaway yet! This time we're giving away $100, split among 10 lucky winners ($10 each). To participate, simply comment anything on this post. Winners will be announced on 25th December. Good luck! One entry per person. Winners will be"
     },
     {
       "source": "SB.SB",
