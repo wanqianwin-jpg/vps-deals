@@ -1,20 +1,31 @@
 {
-  "updated_at": "2026-12-17T04:56:16.292951+00:00",
+  "updated_at": "2026-12-17T12:32:25.239317+00:00",
   "count": 32,
   "deals": [
     {
       "source": "NodeSeek",
-      "title": "原价 150 PUSH 出 小鸡 OVH IE 区 KS-b 法国GRA | 32G | 120GB SSD 续费 9.9欧",
-      "url": "https://www.nodeseek.com/post-1135917-1",
-      "price": 9.9,
-      "price_text": "€9.9",
-      "kind": "other",
+      "title": "[出]八折出 bytevirt VPS-512-KVM-lite-TW和",
+      "url": "https://www.nodeseek.com/post-1136926-1",
+      "price": 65.26,
+      "price_text": "¥65.26",
+      "kind": "vps",
       "specs": [
-        "32GB硬盘",
-        "120GBSSD"
+        "511Core",
+        "10GBNVMe"
       ],
-      "published": "2026-12-17T04:43:26+00:00",
-      "snippet": "OVH独服（KS-B）机器配置：机房：GRACPU：E5-1620v2(4核/8线程）内存：32GB硬盘：120GBSSD类型：独立服务器月付：9.9欧/月（首月安装费€9.9）宽带：上行：500M下行：1G不限流量账单到期：2027年1月16自备IE区账号可支付宝口令红包先钱后机支持中介费用自理"
+      "published": "2026-12-17T12:26:37+00:00",
+      "snippet": "VPS-512-KVM-lite-TW半年付价格：八折*¥65.26=¥511Core(s)(FairShare)512MBRAM10GBNVMe1IPv4Address1/64IPv6Subnet1TB@500MbpspermonthVPS-512-KVM-Premium-JP年付价格：八折*¥98.9=¥79S"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "Zenlayer | Christmas Cashback | Spend $10 Get $20, Up to $200 Back",
+      "url": "https://lowendtalk.com/discussion/225139/zenlayer-christmas-cashback-spend-10-get-20-up-to-200-back",
+      "price": 10.0,
+      "price_text": "$10",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-17T08:46:09+00:00",
+      "snippet": "This Christmas we're giving credit back on what you spend. Open any Elastic Compute (VPS) or Bare Metal server between Dec 17 and Dec 31 (UTC) and what you pay on it earns you account credit at each tier: * Spend $10, get $20 * Spend $100, get $50 * Spend $300, get $100 * Spend $500, get $200 How it"
     },
     {
       "source": "LowEndTalk",
@@ -283,17 +294,6 @@
     },
     {
       "source": "LowEndTalk",
-      "title": "Host Mayo | Intel Xeon Dedicated Servers USA from $50/mo | Xeon Gold + NVIDIA A1000 GPU $300/mo",
-      "url": "https://lowendtalk.com/discussion/224632/host-mayo-intel-xeon-dedicated-servers-usa-from-50-mo-xeon-gold-nvidia-a1000-gpu-300-mo",
-      "price": 50.0,
-      "price_text": "from $50",
-      "kind": "dedicated",
-      "specs": [],
-      "published": "2026-12-06T16:43:39+00:00",
-      "snippet": "Host Mayo has fresh stock of Intel Xeon dedicated servers in the USA, plus one GPU-enabled Xeon Gold server with an NVIDIA A1000. Every server is bare metal with full root access, IPMI/KVM and custom ISO support. All prices are in USD and billed monthly. Intel Xeon Dedicated Servers - In Stock Xeon "
-    },
-    {
-      "source": "LowEndTalk",
       "title": "HOST-C Burst Hour today 10:47 UTC | €25/€50 gift card + equal coupon | NVMe VPS €7.41/mo (~$8)",
       "url": "https://lowendtalk.com/discussion/224566/host-c-burst-hour-today-10-47-utc-25-50-gift-card-equal-coupon-nvme-vps-7-41-mo-8",
       "price": 7.41,
@@ -356,14 +356,16 @@
     },
     {
       "source": "SB.SB",
-      "title": "VMRack L3.VPS.1C2G.Base 美国洛杉矶 1 核 2GB/20GB 三网精品",
-      "url": "https://sb.sb/t/28083/",
-      "price": 650.0,
-      "price_text": "¥650",
-      "kind": "vps",
-      "specs": [],
+      "title": "【限时送断货线路机】出 干杯云 AT&T 网关升级版真家宽 ¥899 剩约 6.2 个月 约 145 / 月",
+      "url": "https://sb.sb/t/28435/",
+      "price": 145.0,
+      "price_text": "¥145/月",
+      "kind": "other",
+      "specs": [
+        "2 vCPU"
+      ],
       "published": null,
-      "snippet": "厂商：VMRack 套餐：L3.VPS.1C2G.Base 机房：美国洛杉矶 配置：1 核 / 2GB / 20GB，流量 1000GB/月，带宽 500Mbps 线路：三网精品 CN2 GIA / 9929 / CMIN2，IP 段 38.64.57.x，IP 正常 售价：¥650 总价；续费 $49/年同价；到期 2027-04-11 交付：官方 PUSH，过户免费；中介：可选认证中介，中介费"
+      "snippet": "一手，干杯云 AT&T 商业宽带 PRO · 网关升级版，真家宽 IP。 配置：2 vCPU / 2GB / 20GB，200Mbps，流量不限（单向超过 2TB 后限速 4MB/s）。 到期：2027-06-20，剩约 6.2 个月，自动续费已关。 价格：¥899 总价，折合约 ¥145/月。官网月付 ¥200，半年付 9 折约 ¥180/月，年付 8 折约 ¥160/月。 【限时赠送】干杯云"
     },
     {
       "source": "SB.SB",
