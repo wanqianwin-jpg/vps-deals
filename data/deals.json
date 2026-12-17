@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-16T23:49:43.165081+00:00",
-  "count": 31,
+  "updated_at": "2026-12-17T04:56:16.292951+00:00",
+  "count": 32,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "原价 150 PUSH 出 小鸡 OVH IE 区 KS-b 法国GRA | 32G | 120GB SSD 续费 9.9欧",
+      "url": "https://www.nodeseek.com/post-1135917-1",
+      "price": 9.9,
+      "price_text": "€9.9",
+      "kind": "other",
+      "specs": [
+        "32GB硬盘",
+        "120GBSSD"
+      ],
+      "published": "2026-12-17T04:43:26+00:00",
+      "snippet": "OVH独服（KS-B）机器配置：机房：GRACPU：E5-1620v2(4核/8线程）内存：32GB硬盘：120GBSSD类型：独立服务器月付：9.9欧/月（首月安装费€9.9）宽带：上行：500M下行：1G不限流量账单到期：2027年1月16自备IE区账号可支付宝口令红包先钱后机支持中介费用自理"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "natvps.cc | NAT LXC VPS $5.50/yr (US, LT, FI) | GPU Slice VPS from $4.99/wk | KVM & 5G Mobile VPS",
+      "url": "https://lowendtalk.com/discussion/225132/natvps-cc-nat-lxc-vps-5-50-yr-us-lt-fi-gpu-slice-vps-from-4-99-wk-kvm-5g-mobile-vps",
+      "price": 4.99,
+      "price_text": "from $4.99",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-17T04:28:33+00:00",
+      "snippet": "Hi LET, Since our initial launch thread, we have lowered our base annual pricing (now starting at $5.50/year - $0.46/month, or $4.40/year on 3-year prepay) and expanded our platform with Datacenter NAT KVM, 5G Mobile Carrier NAT KVM, AMD Radeon AI PRO R9700 GPU Slice VPS (from $4.99/week), 70+ 1-Cli"
+    },
     {
       "source": "LowEndTalk",
       "title": "Tencent Cloud Lighthouse | Singapore 2 vCPU, 2 GB RAM VPS | US$35.40 first year with code",
@@ -277,17 +302,6 @@
       "specs": [],
       "published": "2026-12-05T09:26:46+00:00",
       "snippet": "Burst Hour today, 10:47–11:47 UTC. Only posting the time here. Burst Hour (10 cards per value, one per email): * €25 card (~$27) = €25 account credit + a separate €25 coupon * €50 card (~$54) = €50 account credit + a separate €50 coupon The credit pays any invoice, renewals included. The coupon pays"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "[Caliber Node] Big Racks, Cheap Thrills — 1GB Docker Apps $5/year · BYOH $15 Lifetime",
-      "url": "https://lowendtalk.com/discussion/224550/caliber-node-big-racks-cheap-thrills-1gb-docker-apps-5-year-byoh-15-lifetime",
-      "price": 5.0,
-      "price_text": "$5/year",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-04T19:47:16+00:00",
-      "snippet": "Big racks. Cheap thrills. Get your stack up. We’ll keep it up all night. Meet Dock Me Long Time—a deeply unserious name for Cloud Apps hosting from Caliber Node. Pick your pleasure Plan RAM PriceThe Quickie 1 GB $5/yearFull Frontal Deployment 2 GB $10/yearAll Night Long 4 GB $30/yearThe Full Load 8 "
     },
     {
       "source": "LowEndBox",
