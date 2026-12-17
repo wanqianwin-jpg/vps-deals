@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T12:32:25.239317+00:00",
-  "count": 32,
+  "updated_at": "2026-12-17T21:51:08.654789+00:00",
+  "count": 31,
   "deals": [
     {
-      "source": "NodeSeek",
-      "title": "[出]八折出 bytevirt VPS-512-KVM-lite-TW和",
-      "url": "https://www.nodeseek.com/post-1136926-1",
-      "price": 65.26,
-      "price_text": "¥65.26",
-      "kind": "vps",
+      "source": "LowEndTalk",
+      "title": "ColoCrossing Dedicated Server Offers | Los Angeles | 100TB Bandwidth | From $49.99/month",
+      "url": "https://lowendtalk.com/discussion/225156/colocrossing-dedicated-server-offers-los-angeles-100tb-bandwidth-from-49-99-month",
+      "price": 49.99,
+      "price_text": "From $49.99",
+      "kind": "dedicated",
       "specs": [
-        "511Core",
-        "10GBNVMe"
+        "960GB SSD",
+        "100TB Bandwidth"
       ],
-      "published": "2026-12-17T12:26:37+00:00",
-      "snippet": "VPS-512-KVM-lite-TW半年付价格：八折*¥65.26=¥511Core(s)(FairShare)512MBRAM10GBNVMe1IPv4Address1/64IPv6Subnet1TB@500MbpspermonthVPS-512-KVM-Premium-JP年付价格：八折*¥98.9=¥79S"
+      "published": "2026-12-17T15:33:28+00:00",
+      "snippet": "LOS ANGELES DEDICATED SERVER SALE! 100TB Bandwidth Dedicated Servers from $49.99/month Shop the sale HERE Why You Should Choose ColoCrossing: * 24/7/365 Expert Support * 100% Network Uptime SLA * Enterprise Infrastructure * Portal Control Panel Los Angeles Dedicated Server Offers: Intel Xeon E3-1230"
     },
     {
       "source": "LowEndTalk",
@@ -342,17 +342,6 @@
       "specs": [],
       "published": "2026-12-03T22:32:54+00:00",
       "snippet": "Hi LET, we are MAM-JAHN, the hosting brand of Darkmatter IT, a registered business based in Massing, Bavaria, Germany. This is our first offer thread on LET, so below is who we are, what we sell and what it costs. At a glance * Location: Frankfurt am Main, Germany, own ASN AS201687 * Pico and VPS: A"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Godlike.host | KVM VPS from $2 first payment | EPYC 75F3 & Ryzen 9 9950X3D | 50% off any billing ter",
-      "url": "https://lowendtalk.com/discussion/224481/godlike-host-kvm-vps-from-2-first-payment-epyc-75f3-ryzen-9-9950x3d-50-off-any-billing-ter",
-      "price": 2.0,
-      "price_text": "from $2",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-03T15:36:50+00:00",
-      "snippet": "Hi LET, 50% off your first payment — monthly, yearly or longer. Use code LEB50 at checkout. We're Godlike.host (Godlike Digital Solutions SRL, Romania). We run VPS and game server hosting, and we picked two high-clock AMD CPUs for this offer: ⚡ Nitro — AMD EPYC 75F3 Solid all-rounder: websites, bots"
     },
     {
       "source": "SB.SB",
