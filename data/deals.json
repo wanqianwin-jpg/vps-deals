@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T04:18:46.738206+00:00",
-  "count": 29,
+  "updated_at": "2026-12-18T12:07:46.146315+00:00",
+  "count": 27,
   "deals": [
     {
       "source": "LowEndTalk",
@@ -302,32 +302,6 @@
       "specs": [],
       "published": "2026-12-05T09:26:46+00:00",
       "snippet": "Burst Hour today, 10:47–11:47 UTC. Only posting the time here. Burst Hour (10 cards per value, one per email): * €25 card (~$27) = €25 account credit + a separate €25 coupon * €50 card (~$54) = €50 account credit + a separate €50 coupon The credit pays any invoice, renewals included. The coupon pays"
-    },
-    {
-      "source": "LowEndBox",
-      "title": "HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY! Big Bandwidth, Too!",
-      "url": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
-      "price": 7.99,
-      "price_text": "$7.99/Month",
-      "kind": "vps",
-      "specs": [
-        "2 core"
-      ],
-      "published": "2026-12-04T12:00:54+00:00",
-      "snippet": "Welcome, HostCry! They're a Pakistan-based hosting provider who's been in business since 2017, providing a wide range of hosting and domain-related services. Today they're bringing a special offer for our readers: $7.99/month for a 4GB VPS with 2 cores and 5TB of bandwidth! The post HostCry: 4GB VPS"
-    },
-    {
-      "source": "SB.SB",
-      "title": "【限时送断货线路机】出 干杯云 AT&T 网关升级版真家宽 ¥899 剩约 6.2 个月 约 145 / 月",
-      "url": "https://sb.sb/t/28435/",
-      "price": 145.0,
-      "price_text": "¥145/月",
-      "kind": "other",
-      "specs": [
-        "2 vCPU"
-      ],
-      "published": null,
-      "snippet": "一手，干杯云 AT&T 商业宽带 PRO · 网关升级版，真家宽 IP。 配置：2 vCPU / 2GB / 20GB，200Mbps，流量不限（单向超过 2TB 后限速 4MB/s）。 到期：2027-06-20，剩约 6.2 个月，自动续费已关。 价格：¥899 总价，折合约 ¥145/月。官网月付 ¥200，半年付 9 折约 ¥180/月，年付 8 折约 ¥160/月。 【限时赠送】干杯云"
     },
     {
       "source": "SB.SB",
