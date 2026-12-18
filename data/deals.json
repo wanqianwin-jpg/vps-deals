@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:51:08.654789+00:00",
-  "count": 31,
+  "updated_at": "2026-12-18T04:18:46.738206+00:00",
+  "count": 29,
   "deals": [
     {
       "source": "LowEndTalk",
@@ -315,33 +315,6 @@
       ],
       "published": "2026-12-04T12:00:54+00:00",
       "snippet": "Welcome, HostCry! They're a Pakistan-based hosting provider who's been in business since 2017, providing a wide range of hosting and domain-related services. Today they're bringing a special offer for our readers: $7.99/month for a 4GB VPS with 2 cores and 5TB of bandwidth! The post HostCry: 4GB VPS"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Datascale | Seoul, South Korea | AMD EPYC KVM from $4/mo | 2 vCPU / 2 GB / 1 TB for $6/mo | BYO-ASN",
-      "url": "https://lowendtalk.com/discussion/224501/datascale-seoul-south-korea-amd-epyc-kvm-from-4-mo-2-vcpu-2-gb-1-tb-for-6-mo-byo-asn",
-      "price": 4.0,
-      "price_text": "from $4",
-      "kind": "vps",
-      "specs": [
-        "1 GB RAM",
-        "1 vCPU",
-        "25 GB SSD",
-        "3 Gbps"
-      ],
-      "published": "2026-12-03T22:42:45+00:00",
-      "snippet": "Hi LET, We’re Datascale, and we’ve just opened up our Seoul VPS plans to customers outside South Korea. You can now sign up and pay in USD. Plans — KVM, AMD EPYC, monthly billing, recurring price, VAT included Nano — $4/mo 1 vCPU · 1 GB RAM · 25 GB SSD · 500 GB traffic · 3 Gbps shared uplink · 1 IPv"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "MAM-JAHN | Frankfurt DE | EPYC KVM €32/yr ($37.76) | VPS 4GB €8.46/mo ($9.98) | code LET10 | own ASN",
-      "url": "https://lowendtalk.com/discussion/224500/mam-jahn-frankfurt-de-epyc-kvm-32-yr-37-76-vps-4gb-8-46-mo-9-98-code-let10-own-asn",
-      "price": 32.0,
-      "price_text": "€32/yr",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-03T22:32:54+00:00",
-      "snippet": "Hi LET, we are MAM-JAHN, the hosting brand of Darkmatter IT, a registered business based in Massing, Bavaria, Germany. This is our first offer thread on LET, so below is who we are, what we sell and what it costs. At a glance * Location: Frankfurt am Main, Germany, own ASN AS201687 * Pico and VPS: A"
     },
     {
       "source": "SB.SB",
