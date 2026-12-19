@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-19T04:14:07.556776+00:00",
-  "count": 28,
+  "updated_at": "2026-12-19T11:36:43.564458+00:00",
+  "count": 26,
   "deals": [
-    {
-      "source": "NodeSeek",
-      "title": "【出】ZgoCloud 香港 AMD BGP 中国优化 1C1G $58年付 2027-12到期 320包PUSH",
-      "url": "https://www.nodeseek.com/post-1140576-1",
-      "price": 58.0,
-      "price_text": "$58",
-      "kind": "other",
-      "specs": [
-        "10GBNVMe"
-      ],
-      "published": "2026-12-19T04:13:41+00:00",
-      "snippet": "闲置出一台ZgoCloudHongKongAMDVPS-Specials-Starter，香港已有其他机器替代。配置：1核AMDEPYC/1GBDDR4/10GBNVMe/500GB月流量@100Mbps，三网直连BGP中国优化，IP正常未被墙。年付$58，到期2027-12-05，剩余约351天，剩余价值约¥39"
-    },
     {
       "source": "LowEndTalk",
       "title": "ColoCrossing Dedicated Server Offers | Los Angeles | 100TB Bandwidth | From $49.99/month",
@@ -304,17 +291,6 @@
       "specs": [],
       "published": "2026-12-08T12:58:01+00:00",
       "snippet": "SmokyHosts Sales Desk :: sales@smokyhosts.com SmokyHosts , is a registered IT services company in India, offering webhosting services since 2004. This December, we celebrate 22 years of offering webhosting services to the world! Whether you're looking for web hosting, reseller hosting or Virtual Pri"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "HOST-C Burst Hour today 10:47 UTC | €25/€50 gift card + equal coupon | NVMe VPS €7.41/mo (~$8)",
-      "url": "https://lowendtalk.com/discussion/224566/host-c-burst-hour-today-10-47-utc-25-50-gift-card-equal-coupon-nvme-vps-7-41-mo-8",
-      "price": 7.41,
-      "price_text": "€7.41/mo",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-05T09:26:46+00:00",
-      "snippet": "Burst Hour today, 10:47–11:47 UTC. Only posting the time here. Burst Hour (10 cards per value, one per email): * €25 card (~$27) = €25 account credit + a separate €25 coupon * €50 card (~$54) = €50 account credit + a separate €50 coupon The credit pays any invoice, renewals included. The coupon pays"
     },
     {
       "source": "SB.SB",
