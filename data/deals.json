@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-19T11:36:43.564458+00:00",
-  "count": 26,
+  "updated_at": "2026-12-19T16:38:21.937529+00:00",
+  "count": 27,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "【出】摆摊出鸡 · HostDZire · 56IDC · NiiHost",
+      "url": "https://www.nodeseek.com/post-1142028-1",
+      "price": 72.0,
+      "price_text": "$72",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-19T16:25:57+00:00",
+      "snippet": "基础信息编号厂商&型号CPU/内存/硬盘流量续费信息剩余价值/到期时间价格#1HostDZire·LAX-USACloudVPS#14C/6G/100G25T$72/3年$67.66/2029-10-13¥630·溢价¥176.4#2HostDZire·INCloudVPSSpecial#3(Intel)4"
+    },
     {
       "source": "LowEndTalk",
       "title": "ColoCrossing Dedicated Server Offers | Los Angeles | 100TB Bandwidth | From $49.99/month",
