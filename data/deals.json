@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-20T16:57:07.558277+00:00",
-  "count": 26,
+  "updated_at": "2026-12-20T21:11:32.219531+00:00",
+  "count": 27,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
+      "url": "https://lowendtalk.com/discussion/225271/vds-germany-2-vcpus-8gb-ddr4-120gb-nvme-free-backup-1gbps-5-99eur-limited-qty",
+      "price": null,
+      "price_text": null,
+      "kind": "vps",
+      "specs": [
+        "1 vCPU"
+      ],
+      "published": "2026-12-20T20:04:12+00:00",
+      "snippet": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is introducing a new, community-focused offering: a VDS featuring a dedicated CPU core (1 vCPU = 1 physical core), capable of sustained 100% utilization without CP"
+    },
     {
       "source": "LowEndTalk",
       "title": "ColoCrossing Dedicated Server Offers | Los Angeles | 100TB Bandwidth | From $49.99/month",
