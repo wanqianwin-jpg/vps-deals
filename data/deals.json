@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-21T04:25:52.975202+00:00",
-  "count": 27,
+  "updated_at": "2026-12-21T14:28:45.980557+00:00",
+  "count": 28,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "Godlike.host | KVM VPS from $2 first payment | EPYC 75F3 & Ryzen 9 9950X3D | 50% off any billing ter",
+      "url": "https://lowendtalk.com/discussion/225299/godlike-host-kvm-vps-from-2-first-payment-epyc-75f3-ryzen-9-9950x3d-50-off-any-billing-ter",
+      "price": 2.0,
+      "price_text": "from $2",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-21T12:41:39+00:00",
+      "snippet": "Title: Godlike.host | KVM VPS from $2 first payment | EPYC 75F3 & Ryzen 9 9950X3D | 50% off any billing term | LA / US East / NL Hi LET, 50% off your first payment — monthly, yearly or longer. Use code LEB50 at checkout. We're Godlike.host (Godlike Digital Solutions SRL, Romania). We run VPS and gam"
+    },
     {
       "source": "LowEndTalk",
       "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
@@ -307,14 +318,16 @@
     },
     {
       "source": "SB.SB",
-      "title": "懒猫云 | HK/SG/JP 狗妈 | 自租房真家里云 | 黑五折扣鸡 | 明盘包 push |",
-      "url": "https://sb.sb/t/26658/",
-      "price": 0.25,
-      "price_text": "¥0.25/月",
+      "title": "【总 350 包 PUSH 出】BAGE Los Angeles2 - TINY 14.69 刀",
+      "url": "https://sb.sb/t/29630/",
+      "price": 14.69,
+      "price_text": "$14.69",
       "kind": "other",
-      "specs": [],
+      "specs": [
+        "5TB流量"
+      ],
       "published": null,
-      "snippet": "🇭🇰 香港 - 三网精品线路,HK狗妈 · 🇭🇰 HKG-Premium Nano（小杯） 0.1折 — 续费 ¥0.25/月 · 售价 ¥369 🇺🇸 美国 - 美西4837回国优化线路 · 🇺🇸 LA-4837 Basic（大杯） 免费 — 续费免费 · 售价 ¥188 · 🇺🇸 LA-Lite Mini（中杯） 0.1折 — 续费 ¥0.05/月 · 售价 ¥135 · 🇺🇸 LA-4837"
+      "snippet": "1核1内20GB/5TB流量/1G带宽/$14.69 🐔 VPS 剩余价值 📅 交易日期：2026-12-14 💹 外币汇率：1 USD ≈ 6.6879 CNY 💰 续费价格：14.69 USD/年付（约 98.25 元） ⏳ 剩余天数：39天（2027-01-22 到期） 💎 剩余价值：10.50元（约 1.57 USD） 🧾 溢价 / 总价：350.00元 / 360.50元 NQ: htt"
     }
   ]
 }
