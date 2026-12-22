@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-22T00:09:04.795214+00:00",
+  "updated_at": "2026-12-22T13:38:13.230204+00:00",
   "count": 27,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "Host Mayo | KVM VPS USA & NL | 1Gbit Unmetered or 10Gbps | 20% Off Recurring | From $4/mo",
+      "url": "https://lowendtalk.com/discussion/225359/host-mayo-kvm-vps-usa-nl-1gbit-unmetered-or-10gbps-20-off-recurring-from-4-mo",
+      "price": 4.0,
+      "price_text": "From $4",
+      "kind": "vps",
+      "specs": [
+        "10Gbps"
+      ],
+      "published": "2026-12-22T11:46:39+00:00",
+      "snippet": "Host Mayo offers KVM VPS hosting with unmetered bandwidth in Kansas, Utah and the Netherlands, plus 10Gbps VPS in Kansas. All plans come with RAID-10 SSD storage, full root access and instant setup. Coupon: lifetime - 20% off, recurring on every renewal. All prices are in USD, billed monthly, with n"
+    },
     {
       "source": "LowEndTalk",
       "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
@@ -293,17 +306,6 @@
       "specs": [],
       "published": "2026-12-08T20:12:24+00:00",
       "snippet": "Fourplex Telecom LLC is built on unconventional, innovative thinking. Our team has over a decade of IT and networking experience with a focus on thinking outside the box. In short, Fourplex is designed to get things done. We at Fourplex have a flash sale for our Ryzen 9000 plans. Please also read ou"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "[SmokyHosts] Anniversary special deals | $11.11/yr | Flash Sales!",
-      "url": "https://lowendtalk.com/discussion/224729/smokyhosts-anniversary-special-deals-11-11-yr-flash-sales",
-      "price": 11.11,
-      "price_text": "$11.11/yr",
-      "kind": "other",
-      "specs": [],
-      "published": "2026-12-08T12:58:01+00:00",
-      "snippet": "SmokyHosts Sales Desk :: sales@smokyhosts.com SmokyHosts , is a registered IT services company in India, offering webhosting services since 2004. This December, we celebrate 22 years of offering webhosting services to the world! Whether you're looking for web hosting, reseller hosting or Virtual Pri"
     },
     {
       "source": "SB.SB",
