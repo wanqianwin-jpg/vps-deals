@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-23T05:04:17.016392+00:00",
-  "count": 28,
+  "updated_at": "2026-12-23T13:14:41.355129+00:00",
+  "count": 27,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "Epiture | Korea KVM $20/Yr (First 10 $12) | Downstream BGP VPS $4.40/Mo | $300 Giveaway | AS401450",
+      "url": "https://lowendtalk.com/discussion/225432/epiture-korea-kvm-20-yr-first-10-12-downstream-bgp-vps-4-40-mo-300-giveaway-as401450",
+      "price": 20.0,
+      "price_text": "$20/Yr",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-23T10:11:26+00:00",
+      "snippet": "Hello LowEndTalk! 🇰🇷 Epiture is back for Christmas with a yearly Korea VPS deal, and a BGP VPS where your downstream customers are welcome too. Korea has always been a tough location for budget VPS. Transit here costs several times more than in the US or EU, so most \"Korea\" VPS either cost a fortune"
+    },
     {
       "source": "LowEndTalk",
       "title": "Christmas Sale | $11.11 VPS | 10 x $10 giveaway | Double RAM, Bandwidth | Discount Coupons!",
@@ -295,28 +306,6 @@
       ],
       "published": "2026-12-09T22:58:10+00:00",
       "snippet": "TinyDedi https://tinydedi.com Tiny little machines all dedicated to you. Who is TinyDedi ? We are part of MysticDev LLC. We are located in Spring, Texas - Looking Glass **First come first serve. ** Don't be \"that person\" and blast the port. We accept Credit/Debit Cards/PayPal/Crypto AMD Ryzen 7 5700"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
-      "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
-      "price": 183.0,
-      "price_text": "Starting at $183",
-      "kind": "dedicated",
-      "specs": [],
-      "published": "2026-12-09T10:30:10+00:00",
-      "snippet": "Hello LowEndTalk! Looking for a reliable dedicated server with powerful Intel Xeon processors, flexible RAM and high-speed SSD/NVMe storage? Leapswitch Networks is offering Intel Xeon E5 V3/V4 dedicated servers starting at $183/month. Why Choose Leapswitch Dedicated Servers? Powerful High-Speed Proc"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Additional 10% Off First Month Promo code: LET10 - Dedicated Servers from $44.99/mo",
-      "url": "https://lowendtalk.com/discussion/224769/additional-10-off-first-month-promo-code-let10-dedicated-servers-from-44-99-mo",
-      "price": 44.99,
-      "price_text": "from $44.99",
-      "kind": "dedicated",
-      "specs": [],
-      "published": "2026-12-09T09:39:54+00:00",
-      "snippet": "Hey LET, Most of you already know that a spec sheet doesn't tell you whether a server is worth the money. So this time we went through our Dallas, Amsterdam, New York and Chicago lineup and picked six servers where the price makes sense for what you actually get. A 64GB DDR4 box in Dallas, an all-SS"
     },
     {
       "source": "SB.SB",
