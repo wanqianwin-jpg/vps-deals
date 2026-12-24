@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-24T05:11:55.672074+00:00",
-  "count": 26,
+  "updated_at": "2026-12-24T13:24:50.201613+00:00",
+  "count": 24,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "$6/年 洛杉矶 IPv6 Only 小机实测：9929 回程、93 目标大包 88/3/2",
+      "url": "https://www.nodeseek.com/post-1153643-1",
+      "price": 6.0,
+      "price_text": "$6/年",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-24T13:18:52+00:00",
+      "snippet": "$6/年洛杉矶IPv6Only小机实测商家vps.taxi，套餐「洛杉矶IPv6OnlyMini」，年付$6。纯IPv6，每台一个/64，没有IPv4。配置：1CIntelXeonPlatinum8276M@2.19GHz、512M、10GSSD、200Mbps、256GB/月（进出合算），Debian13，KVM"
+    },
     {
       "source": "LowEndTalk",
       "title": "NYC Location | Ryzen 9000 NVMe VPS | 50% OFF SALE | 2GB @ $4/mo | 4GB @ $8/mo | Unmetered Bandwidth",
@@ -256,43 +267,6 @@
       "specs": [],
       "published": "2026-12-11T11:26:37+00:00",
       "snippet": "Hello LowEndTalk! 👋 We're DediByte, LLC, and we're excited to bring the LowEndTalk community some exclusive hosting offers! Whether you're looking for an affordable KVM VPS for your next project, a dedicated server with plenty of room to grow, or reliable cPanel web hosting, we've put together sever"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE, NL, CHI",
-      "url": "https://lowendtalk.com/discussion/224819/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de-nl-chi",
-      "price": 12.99,
-      "price_text": "from €12.99",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-10T11:09:29+00:00",
-      "snippet": "Hello LET Community! 👋 We're back with our regular Budget VPS Sale! We know many of you have probably secured some great deals during Black Friday, but there's always room for another project to host! :p We've got a few new additions and changes this time around: * Budget VPS Nano: A new entry-level"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Trivox | AMS AS216078 | 10G Dedis €159.99/mo | KVM €24.99/yr | Free Reseller API | 3x VPS Giveaway",
-      "url": "https://lowendtalk.com/discussion/224815/trivox-ams-as216078-10g-dedis-159-99-mo-kvm-24-99-yr-free-reseller-api-3x-vps-giveaway",
-      "price": 159.99,
-      "price_text": "€159.99/mo",
-      "kind": "vps",
-      "specs": [
-        "1 vCPU"
-      ],
-      "published": "2026-12-10T07:07:56+00:00",
-      "snippet": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so keeping it simple. Giveaway: 3x KVM-1 (1 vCPU / 2 GB) for one year. Comment anything to join, one entry per account. We draw the 3 winners here on 24 Dec. KVM VPS,"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "[BLACK FRIDAY FLASH SALE RETURNS] EnderHost | NY KVM VPS from $30.60/YR | DOUBLE NVMe | Free BGP",
-      "url": "https://lowendtalk.com/discussion/224808/black-friday-flash-sale-returns-enderhost-ny-kvm-vps-from-30-60-yr-double-nvme-free-bgp",
-      "price": 30.6,
-      "price_text": "from $30.60",
-      "kind": "vps",
-      "specs": [
-        "1Gbps"
-      ],
-      "published": "2026-12-10T05:32:24+00:00",
-      "snippet": "Hello LET! Missed our Black Friday specials? We're bringing them back for another round, and this time we're throwing in DOUBLE NVMe storage at no additional cost! 🇺🇸 New York Budget KVM VPS * Dual Intel Xeon E5-2699 v4 * DDR4 ECC RAM * Samsung 9100 PRO / 990 EVO Plus NVMe * 1Gbps Network Port * 1 D"
     },
     {
       "source": "SB.SB",
