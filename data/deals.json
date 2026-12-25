@@ -1,28 +1,17 @@
 {
-  "updated_at": "2026-12-25T13:13:15.198537+00:00",
-  "count": 26,
+  "updated_at": "2026-12-25T22:32:49.127434+00:00",
+  "count": 24,
   "deals": [
     {
-      "source": "NodeSeek",
-      "title": "让NEON开干杯云新线路，NEON：这¥30也花的太值了，已为你锁定并开通",
-      "url": "https://www.nodeseek.com/post-1156727-1",
-      "price": 30.0,
-      "price_text": "¥30",
-      "kind": "other",
-      "specs": [],
-      "published": "2026-12-25T13:12:49+00:00",
-      "snippet": ""
-    },
-    {
-      "source": "NodeSeek",
-      "title": "【NQ】VPS.TAXI LA Premium 三网9929 IPv6+NAT V4 复测 6刀/y",
-      "url": "https://www.nodeseek.com/post-1156709-1",
-      "price": 6.0,
-      "price_text": "$6",
+      "source": "LowEndTalk",
+      "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
+      "url": "https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new",
+      "price": 3.0,
+      "price_text": "from $3",
       "kind": "vps",
       "specs": [],
-      "published": "2026-12-25T13:04:43+00:00",
-      "snippet": "今天商家为IPV6ONLY机器加上了NATIPV4出口，仅作为出口使用。以下为官方介绍：洛杉矶LAIPv6OnlyMini$6美元/年美国洛杉矶机房KVMVPS，仅IPv6，不含IPv4；每台一个独立的IPv6/64。回程（洛杉矶→中国）：电信、联通、移动均为9929。去程（中国→洛杉矶）：联通9929，移动CMI"
+      "published": "2026-12-25T19:10:21+00:00",
+      "snippet": "inetCloud Inc. — Canadian company, in business since 2018. KVM VPS in 14 locations across North America and Europe. Paris is our newest addition. Promo code: LL7X516MK2 — 25% off for 3 months. Valid until December 31, 2026. New customers, monthly billing. All prices in USD. No setup fees, no contrac"
     },
     {
       "source": "LowEndTalk",
@@ -267,17 +256,6 @@
       "specs": [],
       "published": "2026-12-12T03:49:15+00:00",
       "snippet": "Our biggest savings of the year on SSD Cloud Servers and yearly Dedicated Servers. Every dedicated deal below is under $200 a year, with live stock in the US, Canada, Europe and Australia. ⏰ Ends 2 January 2027 · 📦 While stock lasts · 💵 Prices in USD 🌐 Christmas deals: https://vpsnerds.com/christmas"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Antihost | KVM VPS from $23.88/yr | Ryzen 9950X3D NJ, Xeon & SSD Storage NL | Up to 30% off",
-      "url": "https://lowendtalk.com/discussion/224920/antihost-kvm-vps-from-23-88-yr-ryzen-9950x3d-nj-xeon-ssd-storage-nl-up-to-30-off",
-      "price": 23.88,
-      "price_text": "from $23.88",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-11T19:35:10+00:00",
-      "snippet": "Hi LET, This is Antihost's standing LET offer: fixed prices, not a sale. Every price below is the full recurring price. Renewals cost exactly the same, for as long as you keep the server. Each plan also has its own promo code for a one-time discount on your first invoice: 20% on Shared and Xeon EU p"
     },
     {
       "source": "SB.SB",
