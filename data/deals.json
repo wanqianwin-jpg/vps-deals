@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-25T04:56:23.035292+00:00",
+  "updated_at": "2026-12-25T13:13:15.198537+00:00",
   "count": 26,
   "deals": [
     {
       "source": "NodeSeek",
-      "title": "溜溜v6vps家的HK 独立IPv4 中国优化 $4.79 实付5.26刀每月 巨坑的支付手续费",
-      "url": "https://www.nodeseek.com/post-1155177-1",
-      "price": 4.79,
-      "price_text": "$4.79",
-      "kind": "vps",
+      "title": "让NEON开干杯云新线路，NEON：这¥30也花的太值了，已为你锁定并开通",
+      "url": "https://www.nodeseek.com/post-1156727-1",
+      "price": 30.0,
+      "price_text": "¥30",
+      "kind": "other",
       "specs": [],
-      "published": "2026-12-25T04:51:25+00:00",
+      "published": "2026-12-25T13:12:49+00:00",
       "snippet": ""
     },
     {
       "source": "NodeSeek",
-      "title": "【出】netcup VPS 500 G11s iv BW25",
-      "url": "https://www.nodeseek.com/post-1155168-1",
-      "price": 11.55,
-      "price_text": "€11.55",
+      "title": "【NQ】VPS.TAXI LA Premium 三网9929 IPv6+NAT V4 复测 6刀/y",
+      "url": "https://www.nodeseek.com/post-1156709-1",
+      "price": 6.0,
+      "price_text": "$6",
       "kind": "vps",
       "specs": [],
-      "published": "2026-12-25T04:48:31+00:00",
-      "snippet": "出一台VPS500G11sivBW25-德国,季付11.55到期时间2027年2月284c4g128G-24h内使用超过2t流量限制至200Mbps明盘298交易方法：netcuppush如需中介，中介费买家自理站内信或tgVPS剩余价值计算价格信息续费价格：€11.55(季付)人民币价格：¥82.50汇率：7.1"
+      "published": "2026-12-25T13:04:43+00:00",
+      "snippet": "今天商家为IPV6ONLY机器加上了NATIPV4出口，仅作为出口使用。以下为官方介绍：洛杉矶LAIPv6OnlyMini$6美元/年美国洛杉矶机房KVMVPS，仅IPv6，不含IPv4；每台一个独立的IPv6/64。回程（洛杉矶→中国）：电信、联通、移动均为9929。去程（中国→洛杉矶）：联通9929，移动CMI"
     },
     {
       "source": "LowEndTalk",
@@ -280,15 +280,17 @@
       "snippet": "Hi LET, This is Antihost's standing LET offer: fixed prices, not a sale. Every price below is the full recurring price. Renewals cost exactly the same, for as long as you keep the server. Each plan also has its own promo code for a one-time discount on your first invoice: 20% on Shared and Xeon EU p"
     },
     {
-      "source": "LowEndTalk",
-      "title": "[DediByte] 8GB KVM $8.99/mo | Xeon Dedicated $64.99/mo | cPanel $2.99/mo - LET Exclusive",
-      "url": "https://lowendtalk.com/discussion/224876/dedibyte-8gb-kvm-8-99-mo-xeon-dedicated-64-99-mo-cpanel-2-99-mo-let-exclusive",
-      "price": 8.99,
-      "price_text": "$8.99/mo",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-11T11:26:37+00:00",
-      "snippet": "Hello LowEndTalk! 👋 We're DediByte, LLC, and we're excited to bring the LowEndTalk community some exclusive hosting offers! Whether you're looking for an affordable KVM VPS for your next project, a dedicated server with plenty of room to grow, or reliable cPanel web hosting, we've put together sever"
+      "source": "SB.SB",
+      "title": "干杯云 AT&T 家宽 PRO 洛杉矶 2C2G 纯净度 98 剩余 29 天 包 PUSH ¥168",
+      "url": "https://sb.sb/t/31117/",
+      "price": 178.6,
+      "price_text": "¥178.6/月",
+      "kind": "other",
+      "specs": [
+        "2G内存"
+      ],
+      "published": null,
+      "snippet": "厂商：干杯云 地区：洛杉矶 线路：AT&T 商业宽带 PRO 配置：2核 / 2G内存 / 20G SATA SSD 带宽：200Mbps，不限流量 IP：纯净度98，原生IP + ISP（AS7018） 到期时间：2027-01-23，自动续费已关闭 续费：¥188/月付（原价，优惠后 ¥178.6/月） 注意：大陆不能直连，需自备中转。 交易方式：官方 PUSH 免费。先款后 PUSH，建议走"
     },
     {
       "source": "SB.SB",
