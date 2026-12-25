@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-24T22:33:40.911390+00:00",
-  "count": 24,
+  "updated_at": "2026-12-25T04:56:23.035292+00:00",
+  "count": 26,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "溜溜v6vps家的HK 独立IPv4 中国优化 $4.79 实付5.26刀每月 巨坑的支付手续费",
+      "url": "https://www.nodeseek.com/post-1155177-1",
+      "price": 4.79,
+      "price_text": "$4.79",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-25T04:51:25+00:00",
+      "snippet": ""
+    },
+    {
+      "source": "NodeSeek",
+      "title": "【出】netcup VPS 500 G11s iv BW25",
+      "url": "https://www.nodeseek.com/post-1155168-1",
+      "price": 11.55,
+      "price_text": "€11.55",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-25T04:48:31+00:00",
+      "snippet": "出一台VPS500G11sivBW25-德国,季付11.55到期时间2027年2月284c4g128G-24h内使用超过2t流量限制至200Mbps明盘298交易方法：netcuppush如需中介，中介费买家自理站内信或tgVPS剩余价值计算价格信息续费价格：€11.55(季付)人民币价格：¥82.50汇率：7.1"
+    },
     {
       "source": "LowEndTalk",
       "title": "Dedicated Servers from $44.99/mo (Dallas, Amsterdam, Chicago) - 10% Off First Month - Promo: LET10",
