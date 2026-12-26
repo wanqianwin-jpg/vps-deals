@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-25T22:32:49.127434+00:00",
+  "updated_at": "2026-12-26T04:54:18.672070+00:00",
   "count": 24,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
+      "url": "https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups",
+      "price": 29.38,
+      "price_text": "$29.38/YR",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-25T23:28:20+00:00",
+      "snippet": "Merry Christmas, LowEndTalk! 🎄 We're ending 2026 with our biggest Budget VPS sale yet! Enjoy up to 59.2% OFF recurring pricing on our New York Budget KVM VPS Hosting, along with FREE daily offsite backups for the lifetime of your service. Even lower prices than Black Friday! Budget VPS Hardware & In"
+    },
     {
       "source": "LowEndTalk",
       "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
@@ -245,17 +256,6 @@
       "specs": [],
       "published": "2026-12-12T12:00:32+00:00",
       "snippet": "I guess the guys over at DediRock are not watching their calendars closely, because I got an email this week with an amazing deal! The post Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over – Get a 2GB VPS for Only $12.88/YEAR! appeared first on LowEndBox ."
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "VPSNerds Christmas Specials 2026: Cloud VPS from $18/yr · Dedicated Servers from $105/yr",
-      "url": "https://lowendtalk.com/discussion/224932/vpsnerds-christmas-specials-2026-cloud-vps-from-18-yr-dedicated-servers-from-105-yr",
-      "price": 18.0,
-      "price_text": "from $18",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-12T03:49:15+00:00",
-      "snippet": "Our biggest savings of the year on SSD Cloud Servers and yearly Dedicated Servers. Every dedicated deal below is under $200 a year, with live stock in the US, Canada, Europe and Australia. ⏰ Ends 2 January 2027 · 📦 While stock lasts · 💵 Prices in USD 🌐 Christmas deals: https://vpsnerds.com/christmas"
     },
     {
       "source": "SB.SB",
