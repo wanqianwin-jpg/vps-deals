@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T04:54:18.672070+00:00",
-  "count": 24,
+  "updated_at": "2026-12-26T12:34:52.095057+00:00",
+  "count": 23,
   "deals": [
     {
       "source": "LowEndTalk",
@@ -245,17 +245,6 @@
       "specs": [],
       "published": "2026-12-13T12:47:08+00:00",
       "snippet": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS solutions. If you're looking for a reliable hosting provider, then your search ends here. Features: * Shared NAT IPv4 Address. * 20 Assigned Ports + 1 SSH Port. *"
-    },
-    {
-      "source": "LowEndBox",
-      "title": "Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over – Get a 2GB VPS for Only $12.88/YEAR!",
-      "url": "https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/",
-      "price": 12.88,
-      "price_text": "$12.88/YEAR",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-12T12:00:32+00:00",
-      "snippet": "I guess the guys over at DediRock are not watching their calendars closely, because I got an email this week with an amazing deal! The post Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over – Get a 2GB VPS for Only $12.88/YEAR! appeared first on LowEndBox ."
     },
     {
       "source": "SB.SB",
