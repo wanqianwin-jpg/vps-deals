@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-26T12:34:52.095057+00:00",
-  "count": 23,
+  "updated_at": "2026-12-26T21:28:40.039558+00:00",
+  "count": 25,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "VPS.TC Reseller Program | KVM VPS from $2.25/mo | Telegram shop, WHMCS, WISECP, API | IST, FRA, NYC",
+      "url": "https://lowendtalk.com/discussion/225587/vps-tc-reseller-program-kvm-vps-from-2-25-mo-telegram-shop-whmcs-wisecp-api-ist-fra-nyc",
+      "price": 2.25,
+      "price_text": "from $2.25",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-26T20:37:57+00:00",
+      "snippet": "Hi LET, We are VPS.TC This thread is about our reseller program: you sell servers under your own brand and set your own prices, and we run the infrastructure in Istanbul (Equinix IL4), Frankfurt and New York. Joining is free. There is no minimum order and no monthly fee. You can resell everything we"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "VPS.TC | Istanbul, Frankfurt, New York | NVMe KVM VPS from $2.79/mo or $26.78/yr | 20TB traffic",
+      "url": "https://lowendtalk.com/discussion/225586/vps-tc-istanbul-frankfurt-new-york-nvme-kvm-vps-from-2-79-mo-or-26-78-yr-20tb-traffic",
+      "price": 2.79,
+      "price_text": "from $2.79",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-26T20:06:31+00:00",
+      "snippet": "Hi LET, This is our first offer here, so a short introduction. VPS.TC is the hosting brand on Delaware, USA, with a support office in Istanbul. Istanbul is our main location. We also have servers in New York, and Frankfurt opened this month. The plans and prices are the same in all three locations. "
+    },
     {
       "source": "LowEndTalk",
       "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
@@ -248,7 +270,7 @@
     },
     {
       "source": "SB.SB",
-      "title": "干杯云 AT&T 家宽 PRO 洛杉矶 2C2G 纯净度 98 剩余 29 天 包 PUSH ¥168",
+      "title": "干杯云 AT&T 家宽 PRO 洛杉矶 2C2G 纯净度 80+ 剩余 28 天 包 PUSH ¥168",
       "url": "https://sb.sb/t/31117/",
       "price": 178.6,
       "price_text": "¥178.6/月",
@@ -257,7 +279,7 @@
         "2G内存"
       ],
       "published": null,
-      "snippet": "厂商：干杯云 地区：洛杉矶 线路：AT&T 商业宽带 PRO 配置：2核 / 2G内存 / 20G SATA SSD 带宽：200Mbps，不限流量 IP：纯净度98，原生IP + ISP（AS7018） 到期时间：2027-01-23，自动续费已关闭 续费：¥188/月付（原价，优惠后 ¥178.6/月） 注意：大陆不能直连，需自备中转。 交易方式：官方 PUSH 免费。先款后 PUSH，建议走"
+      "snippet": "厂商：干杯云 地区：洛杉矶 线路：AT&T 商业宽带 PRO 配置：2核 / 2G内存 / 20G SATA SSD 带宽：200Mbps，不限流量 IP：纯净度 80+（12月26日实测 80–81，分数浮动），原生 IP + ISP（AS7018） 到期时间：2027-01-23，自动续费已关闭 续费：¥188/月付（原价，优惠后 ¥178.6/月） 注意：大陆不能直连，需自备中转。 交易方式"
     },
     {
       "source": "SB.SB",
