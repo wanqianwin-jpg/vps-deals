@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-26T21:28:40.039558+00:00",
-  "count": 25,
+  "updated_at": "2026-12-27T04:42:24.933337+00:00",
+  "count": 24,
   "deals": [
-    {
-      "source": "LowEndTalk",
-      "title": "VPS.TC Reseller Program | KVM VPS from $2.25/mo | Telegram shop, WHMCS, WISECP, API | IST, FRA, NYC",
-      "url": "https://lowendtalk.com/discussion/225587/vps-tc-reseller-program-kvm-vps-from-2-25-mo-telegram-shop-whmcs-wisecp-api-ist-fra-nyc",
-      "price": 2.25,
-      "price_text": "from $2.25",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-26T20:37:57+00:00",
-      "snippet": "Hi LET, We are VPS.TC This thread is about our reseller program: you sell servers under your own brand and set your own prices, and we run the infrastructure in Istanbul (Equinix IL4), Frankfurt and New York. Joining is free. There is no minimum order and no monthly fee. You can resell everything we"
-    },
     {
       "source": "LowEndTalk",
       "title": "VPS.TC | Istanbul, Frankfurt, New York | NVMe KVM VPS from $2.79/mo or $26.78/yr | 20TB traffic",
