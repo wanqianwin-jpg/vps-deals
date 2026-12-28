@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-27T21:56:51.009283+00:00",
-  "count": 21,
+  "updated_at": "2026-12-28T05:06:53.339573+00:00",
+  "count": 22,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "【慢出】剩余价值6折出 ZgoCloud HK香港 AMD 特惠款｜45刀年付",
+      "url": "https://www.nodeseek.com/post-1162882-1",
+      "price": 45.0,
+      "price_text": "$45",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-28T05:02:23+00:00",
+      "snippet": "HongKongAMDVPS-Specials-Starter，$45/年2027-06-07到期，剩余价值132,六折791c1g10g，100M500GPUSH费我出，商家比较特殊，需要发工单push，所以交易需要消耗一点时间NQ有点久了，只做参考💻基本信息++++++++++++++++++++++++++"
+    },
     {
       "source": "LowEndTalk",
       "title": "[US] NEW YEAR 2027 | VPS $0.75/mo & $7/yr | FREE BGP | 30TB BW | LA Expansion",
