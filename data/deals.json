@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-29T14:40:10.976500+00:00",
-  "count": 25,
+  "updated_at": "2026-12-29T23:11:59.348281+00:00",
+  "count": 24,
   "deals": [
-    {
-      "source": "NodeSeek",
-      "title": "[出] 出 OVH IE KS-5-A 1月28到期",
-      "url": "https://www.nodeseek.com/post-1166790-1",
-      "price": 26.99,
-      "price_text": "€26.99",
-      "kind": "other",
-      "specs": [],
-      "published": "2026-12-29T14:35:55+00:00",
-      "snippet": "配置XeonE-2274G(4核/8线程)/32GBDDR4/2×NVME960GB/€26.99下载10G带宽，上传500M地区：德国月续费：€26.99到期时间：2027年1月28日出售价格：700元"
-    },
     {
       "source": "LowEndTalk",
       "title": "VM6 UK VPS | From £1.75/m | Gold 6230 | EPYC 7642 | Ryzen 9950X | VirtFusion | Snapshot Backups",
