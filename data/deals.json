@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-28T15:46:28.766919+00:00",
-  "count": 21,
+  "updated_at": "2026-12-29T01:32:40.785276+00:00",
+  "count": 22,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "Ryzen 9 9950X KVM, 2 vCPU / 4 GB DDR5 / 100 GB NVMe - $79.05/yr",
+      "url": "https://lowendtalk.com/discussion/225671/ryzen-9-9950x-kvm-2-vcpu-4-gb-ddr5-100-gb-nvme-79-05-yr",
+      "price": 79.05,
+      "price_text": "$79.05/yr",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-28T20:19:35+00:00",
+      "snippet": "Hi LowEndTalk, and Happy New Year! My name's Shawn, owner and operator of One Fathom LLC, a small, independently owned US hosting company. We've been providing web hosting and custom VPS solutions since 2016, primarily serving customers through word of mouth and referrals. We're excited to expand ou"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "Antihost | KVM VPS from $23.88/yr | Ryzen 9950X3D NJ, Xeon & SSD Storage NL | Up to 30% off",
+      "url": "https://lowendtalk.com/discussion/225669/antihost-kvm-vps-from-23-88-yr-ryzen-9950x3d-nj-xeon-ssd-storage-nl-up-to-30-off",
+      "price": 23.88,
+      "price_text": "from $23.88",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-28T19:58:56+00:00",
+      "snippet": "Hi LET, This is Antihost's standing LET offer: fixed prices, not a sale. Every price below is the full recurring price. Renewals cost exactly the same, for as long as you keep the server. ORDER HERE: https://antihost.com/lowendtalk-vps/ How to order: 1. Open the page above and pick your plan and bil"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "[US-NJ] Dual Xeon Gold 6134 $119/mo | Dual Xeon Gold 6246 $139/mo",
+      "url": "https://lowendtalk.com/discussion/225660/us-nj-dual-xeon-gold-6134-119-mo-dual-xeon-gold-6246-139-mo",
+      "price": 119.0,
+      "price_text": "$119/mo",
+      "kind": "dedicated",
+      "specs": [],
+      "published": "2026-12-28T16:27:26+00:00",
+      "snippet": "Hey everyone! Burke here from Exos Technologies. Excited to share our first offer with the community! We primarily specialize in bare-metal GPU infrastructure, but we also have a handful of dedicated CPU servers available that we'd like to offer at a discounted recurring rate. All servers are locate"
+    },
     {
       "source": "LowEndTalk",
       "title": "KVM VPS in Paris, 4 GB RAM / 50 GB SSD: €39.19 ($41.91)/year, recurring",
@@ -162,20 +195,6 @@
     },
     {
       "source": "LowEndTalk",
-      "title": "ColoCrossing Dedicated Server Offers | Los Angeles | 100TB Bandwidth | From $49.99/month",
-      "url": "https://lowendtalk.com/discussion/225156/colocrossing-dedicated-server-offers-los-angeles-100tb-bandwidth-from-49-99-month",
-      "price": 49.99,
-      "price_text": "From $49.99",
-      "kind": "dedicated",
-      "specs": [
-        "960GB SSD",
-        "100TB Bandwidth"
-      ],
-      "published": "2026-12-17T15:33:28+00:00",
-      "snippet": "LOS ANGELES DEDICATED SERVER SALE! 100TB Bandwidth Dedicated Servers from $49.99/month Shop the sale HERE Why You Should Choose ColoCrossing: * 24/7/365 Expert Support * 100% Network Uptime SLA * Enterprise Infrastructure * Portal Control Panel Los Angeles Dedicated Server Offers: Intel Xeon E3-1230"
-    },
-    {
-      "source": "LowEndTalk",
       "title": "Zenlayer | Christmas Cashback | Spend $10 Get $20, Up to $200 Back",
       "url": "https://lowendtalk.com/discussion/225139/zenlayer-christmas-cashback-spend-10-get-20-up-to-200-back",
       "price": 10.0,
@@ -210,17 +229,6 @@
       ],
       "published": "2026-12-16T09:10:55+00:00",
       "snippet": "Hi LET, I work at Tencent Cloud. Our Singapore Lighthouse Linux Starter plan costs US$50.40 for 12 months prepaid. The XMS27NY50FORUM voucher takes US$15 off an eligible order, bringing the first year to US$35.40 before any applicable taxes. What you get in Singapore * 2 vCPUs (KVM), 2 GB RAM and a "
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "ST-Hosting | Frankfurt KVM | 8 GB RAM, 50 GB NVMe | €49/yr recurring excl. VAT | 10× 1-year giveaway",
-      "url": "https://lowendtalk.com/discussion/225045/st-hosting-frankfurt-kvm-8-gb-ram-50-gb-nvme-49-yr-recurring-excl-vat-10-1-year-giveaway",
-      "price": 49.0,
-      "price_text": "€49/yr",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-14T17:01:47+00:00",
-      "snippet": "Hi LowEndTalk, we’re releasing 100 KVM VPS at firstcolo in Frankfurt, Germany for €49/year excluding VAT, with the same base price at every renewal. One VPS purchase per customer. We’re also giving away ten VPS of the same configuration, each free for 12 months. Giveaway Reply once to this thread to"
     },
     {
       "source": "SB.SB",
