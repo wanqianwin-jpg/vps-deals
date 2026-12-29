@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-29T01:32:40.785276+00:00",
-  "count": 22,
+  "updated_at": "2026-12-29T14:40:10.976500+00:00",
+  "count": 25,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "[出] 出 OVH IE KS-5-A 1月28到期",
+      "url": "https://www.nodeseek.com/post-1166790-1",
+      "price": 26.99,
+      "price_text": "€26.99",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-29T14:35:55+00:00",
+      "snippet": "配置XeonE-2274G(4核/8线程)/32GBDDR4/2×NVME960GB/€26.99下载10G带宽，上传500M地区：德国月续费：€26.99到期时间：2027年1月28日出售价格：700元"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "VM6 UK VPS | From £1.75/m | Gold 6230 | EPYC 7642 | Ryzen 9950X | VirtFusion | Snapshot Backups",
+      "url": "https://lowendtalk.com/discussion/225698/vm6-uk-vps-from-1-75-m-gold-6230-epyc-7642-ryzen-9950x-virtfusion-snapshot-backups",
+      "price": 1.75,
+      "price_text": "From £1.75",
+      "kind": "vps",
+      "specs": [],
+      "published": "2026-12-29T12:17:27+00:00",
+      "snippet": "Hope everyone had a good Christmas! The Winter Sale is done, and by popular demand the Budget range is back in stock, starting at £1.75 a month. If you've not come across us before, VM6 Networks is a small UK host (company no. 16553775) looking after over 750 VPS in Coventry, Norwich and Basingstoke"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "★ RoboVPS® offers: Full h/w KVM VPS, AMD Ryzen 9 9950X based plans; Russia, USA, Europe locations ★",
+      "url": "https://lowendtalk.com/discussion/225678/robovps-offers-full-h-w-kvm-vps-amd-ryzen-9-9950x-based-plans-russia-usa-europe-locations",
+      "price": null,
+      "price_text": null,
+      "kind": "vps",
+      "specs": [
+        "2 GB RAM",
+        "4 GB RAM",
+        "3 vCPU",
+        "4 vCPU",
+        "35 GB SSD",
+        "70 GB SSD"
+      ],
+      "published": "2026-12-29T04:55:09+00:00",
+      "snippet": "Last post in 2026 year! Prices of KVM SSD VPS in Russia, USA, Netherlands, Finland, Germany: Mars 3.0: 3 vCPU / 2 GB RAM / 35 GB SSD STORAGE / 250-300 Mbit port, unmetered traffic (FUP terms) 679₽ (~8.2$). Earth 3.0: 4 vCPU / 4 GB RAM / 70 GB SSD STORAGE / 250-300 Mbit port, unmetered traffic (FUP t"
+    },
     {
       "source": "LowEndTalk",
       "title": "Ryzen 9 9950X KVM, 2 vCPU / 4 GB DDR5 / 100 GB NVMe - $79.05/yr",
