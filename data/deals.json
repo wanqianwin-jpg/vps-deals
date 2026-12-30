@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-29T23:11:59.348281+00:00",
-  "count": 24,
+  "updated_at": "2026-12-30T05:20:06.382115+00:00",
+  "count": 26,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "【找车友】云悠日本东京原生落地-¥6.6/月",
+      "url": "https://www.nodeseek.com/post-1167949-1",
+      "price": 6.6,
+      "price_text": "¥6.6/月",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-30T05:06:25+00:00",
+      "snippet": "自用Yunyoo日本东京JP2Lite（1C1G/500M口，纯国际无大陆优化），总流量1TB/月双向，自己每月只用100G左右，找1位车友分摊，含车主共2人一、机器与IP情况线路：东京JP2纯国际（NTT+GSL+SoftBank+BBIX等），无大陆直连优化；单栈IPv4，无IPv6IP质量：IPXO广播日本原"
+    },
+    {
+      "source": "NodeSeek",
+      "title": "【出】总价350 明盘出 LowEndRack E5v2-F3 $9.99/月 美国家宽（69.213段 / 1G无限流量）",
+      "url": "https://www.nodeseek.com/post-1167947-1",
+      "price": 9.99,
+      "price_text": "$9.99/月",
+      "kind": "other",
+      "specs": [],
+      "published": "2026-12-30T05:05:46+00:00",
+      "snippet": "机型配置：LowEndRackE5v2-F3VPS，AT&T美国家宽，69.213.x.x段，1G口无限流量续费与到期：$9.99/月，2027-01-26到期IP质量测试：https://www.nodeseek.com/post-1160379-1定价：总价¥350明盘，支持走NS官方中介，中介费买家自"
+    },
     {
       "source": "LowEndTalk",
       "title": "VM6 UK VPS | From £1.75/m | Gold 6230 | EPYC 7642 | Ryzen 9950X | VirtFusion | Snapshot Backups",
