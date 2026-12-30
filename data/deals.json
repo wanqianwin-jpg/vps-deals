@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-30T05:20:06.382115+00:00",
-  "count": 26,
+  "updated_at": "2026-12-30T13:47:33.733768+00:00",
+  "count": 25,
   "deals": [
     {
       "source": "NodeSeek",
-      "title": "【找车友】云悠日本东京原生落地-¥6.6/月",
-      "url": "https://www.nodeseek.com/post-1167949-1",
-      "price": 6.6,
-      "price_text": "¥6.6/月",
-      "kind": "other",
-      "specs": [],
-      "published": "2026-12-30T05:06:25+00:00",
-      "snippet": "自用Yunyoo日本东京JP2Lite（1C1G/500M口，纯国际无大陆优化），总流量1TB/月双向，自己每月只用100G左右，找1位车友分摊，含车主共2人一、机器与IP情况线路：东京JP2纯国际（NTT+GSL+SoftBank+BBIX等），无大陆直连优化；单栈IPv4，无IPv6IP质量：IPXO广播日本原"
+      "title": "[NQ] 云悠 JP TOKYO IIJ VPS（JP1,￥17.99每月）四合一综合体检报告",
+      "url": "https://www.nodeseek.com/post-1169137-1",
+      "price": null,
+      "price_text": null,
+      "kind": "vps",
+      "specs": [
+        "8GBDisk"
+      ],
+      "published": "2026-12-30T13:38:40+00:00",
+      "snippet": "[NQ]云悠JPTOKYOIIJVPS（JP1,￥17.99每月）四合一综合体检报告地区/ASN：日本东京（74.113.*.*·AS18526DDPSNetworks,LLC，ARIN广播）核心配置：AMDRyzen99950X1核（4292MHz）/470MBRAM/9.8GBDisk/KVM测试时间：2026"
     },
     {
-      "source": "NodeSeek",
-      "title": "【出】总价350 明盘出 LowEndRack E5v2-F3 $9.99/月 美国家宽（69.213段 / 1G无限流量）",
-      "url": "https://www.nodeseek.com/post-1167947-1",
-      "price": 9.99,
-      "price_text": "$9.99/月",
-      "kind": "other",
+      "source": "LowEndTalk",
+      "title": "[SG/JP] Tencent Cloud VPS | New users: 2GB $10.08, 4GB $28.80 first year | $35 off $70+",
+      "url": "https://lowendtalk.com/discussion/225742/sg-jp-tencent-cloud-vps-new-users-2gb-10-08-4gb-28-80-first-year-35-off-70",
+      "price": 72.0,
+      "price_text": "from $72",
+      "kind": "vps",
       "specs": [],
-      "published": "2026-12-30T05:05:46+00:00",
-      "snippet": "机型配置：LowEndRackE5v2-F3VPS，AT&T美国家宽，69.213.x.x段，1G口无限流量续费与到期：$9.99/月，2027-01-26到期IP质量测试：https://www.nodeseek.com/post-1160379-1定价：总价¥350明盘，支持走NS官方中介，中介费买家自"
+      "published": "2026-12-30T09:49:25+00:00",
+      "snippet": "Hey LET, First time buying Lighthouse? In Singapore and Tokyo, 2GB is $10.08 and 4GB is $28.80 for the first year. No code needed. Already have a box with us? You can use XMS27NY70FORUM for $35 off a new eligible annual order of $70+. That brings the Singapore 4GB plan from $72 to $37 for the first "
     },
     {
       "source": "LowEndTalk",
@@ -265,21 +267,6 @@
       "specs": [],
       "published": "2026-12-17T04:28:33+00:00",
       "snippet": "Hi LET, Since our initial launch thread, we have lowered our base annual pricing (now starting at $5.50/year - $0.46/month, or $4.40/year on 3-year prepay) and expanded our platform with Datacenter NAT KVM, 5G Mobile Carrier NAT KVM, AMD Radeon AI PRO R9700 GPU Slice VPS (from $4.99/week), 70+ 1-Cli"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "Tencent Cloud Lighthouse | Singapore 2 vCPU, 2 GB RAM VPS | US$35.40 first year with code",
-      "url": "https://lowendtalk.com/discussion/225096/tencent-cloud-lighthouse-singapore-2-vcpu-2-gb-ram-vps-us-35-40-first-year-with-code",
-      "price": 35.4,
-      "price_text": "US$35.40",
-      "kind": "vps",
-      "specs": [
-        "2 GB RAM",
-        "2 vCPU",
-        "40 GB SSD"
-      ],
-      "published": "2026-12-16T09:10:55+00:00",
-      "snippet": "Hi LET, I work at Tencent Cloud. Our Singapore Lighthouse Linux Starter plan costs US$50.40 for 12 months prepaid. The XMS27NY50FORUM voucher takes US$15 off an eligible order, bringing the first year to US$35.40 before any applicable taxes. What you get in Singapore * 2 vCPUs (KVM), 2 GB RAM and a "
     },
     {
       "source": "SB.SB",
