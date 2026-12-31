@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:22:37.757814+00:00",
-  "count": 23,
+  "updated_at": "2026-12-31T13:59:09.400774+00:00",
+  "count": 22,
   "deals": [
     {
       "source": "LowEndTalk",
@@ -234,19 +234,8 @@
       "snippet": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is introducing a new, community-focused offering: a VDS featuring a dedicated CPU core (1 vCPU = 1 physical core), capable of sustained 100% utilization without CP"
     },
     {
-      "source": "LowEndTalk",
-      "title": "Zenlayer | Christmas Cashback | Spend $10 Get $20, Up to $200 Back",
-      "url": "https://lowendtalk.com/discussion/225139/zenlayer-christmas-cashback-spend-10-get-20-up-to-200-back",
-      "price": 10.0,
-      "price_text": "$10",
-      "kind": "other",
-      "specs": [],
-      "published": "2026-12-17T08:46:09+00:00",
-      "snippet": "This Christmas we're giving credit back on what you spend. Open any Elastic Compute (VPS) or Bare Metal server between Dec 17 and Dec 31 (UTC) and what you pay on it earns you account credit at each tier: * Spend $10, get $20 * Spend $100, get $50 * Spend $300, get $100 * Spend $500, get $200 How it"
-    },
-    {
       "source": "SB.SB",
-      "title": "干杯云 AT&T 家宽 PRO 洛杉矶 2C2G 纯净度 80+ 剩余 27 天 包 PUSH ¥158",
+      "title": "干杯云 AT&T 家宽 PRO 洛杉矶 2C2G 纯净度 80+ 剩余 23 天 包 PUSH ¥145",
       "url": "https://sb.sb/t/31117/",
       "price": 178.6,
       "price_text": "¥178.6/月",
@@ -255,7 +244,7 @@
         "2G内存"
       ],
       "published": null,
-      "snippet": "厂商：干杯云 地区：洛杉矶 线路：AT&T 商业宽带 PRO 配置：2核 / 2G内存 / 20G SATA SSD 带宽：200Mbps，不限流量 IP：纯净度 80+（12月26日实测 80–81，分数浮动），原生 IP + ISP（AS7018） 到期时间：2027-01-23，剩余27天，自动续费已关闭 续费：¥188/月付（原价，优惠后 ¥178.6/月） 注意：大陆不能直连，需自备中转"
+      "snippet": "厂商：干杯云 地区：洛杉矶 线路：AT&T 商业宽带 PRO 配置：2核 / 2G内存 / 20G SATA SSD 带宽：200Mbps，不限流量 IP：纯净度 80+（12月26日实测 80–81，分数浮动），原生 IP + ISP（AS7018） 到期时间：2027-01-23，剩余23天，自动续费已关闭 续费：¥188/月付（原价，优惠后 ¥178.6/月） 注意：大陆不能直连，需自备中转"
     },
     {
       "source": "SB.SB",
