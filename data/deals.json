@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:49:35.344447+00:00",
-  "count": 24,
+  "updated_at": "2026-12-31T05:22:37.757814+00:00",
+  "count": 23,
   "deals": [
     {
       "source": "LowEndTalk",
@@ -243,17 +243,6 @@
       "specs": [],
       "published": "2026-12-17T08:46:09+00:00",
       "snippet": "This Christmas we're giving credit back on what you spend. Open any Elastic Compute (VPS) or Bare Metal server between Dec 17 and Dec 31 (UTC) and what you pay on it earns you account credit at each tier: * Spend $10, get $20 * Spend $100, get $50 * Spend $300, get $100 * Spend $500, get $200 How it"
-    },
-    {
-      "source": "LowEndTalk",
-      "title": "natvps.cc | NAT LXC VPS $5.50/yr (US, LT, FI) | GPU Slice VPS from $4.99/wk | KVM & 5G Mobile VPS",
-      "url": "https://lowendtalk.com/discussion/225132/natvps-cc-nat-lxc-vps-5-50-yr-us-lt-fi-gpu-slice-vps-from-4-99-wk-kvm-5g-mobile-vps",
-      "price": 4.99,
-      "price_text": "from $4.99",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-17T04:28:33+00:00",
-      "snippet": "Hi LET, Since our initial launch thread, we have lowered our base annual pricing (now starting at $5.50/year - $0.46/month, or $4.40/year on 3-year prepay) and expanded our platform with Datacenter NAT KVM, 5G Mobile Carrier NAT KVM, AMD Radeon AI PRO R9700 GPU Slice VPS (from $4.99/week), 70+ 1-Cli"
     },
     {
       "source": "SB.SB",
