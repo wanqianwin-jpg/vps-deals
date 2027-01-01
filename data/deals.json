@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-31T23:14:27.306773+00:00",
-  "count": 22,
+  "updated_at": "2027-01-01T05:43:51.432047+00:00",
+  "count": 23,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "【出】剩余出HK-V6 LXC、洛杉矶C.Pre",
+      "url": "https://www.nodeseek.com/post-1173087-1",
+      "price": 19.99,
+      "price_text": "¥19.99",
+      "kind": "vps",
+      "specs": [],
+      "published": "2027-01-01T05:41:37+00:00",
+      "snippet": "HK-V6LXC4.7r到期2027-01-18续费1.2刀/月流量38.0GB/1.00TB洛杉矶C.PreCMIN2+9929+CN2流量计费(US5)13.8r到期时间：2027-01-21续费¥19.99r/月流量11.15/400.00GB先款后机，可以push"
+    },
     {
       "source": "LowEndTalk",
       "title": "[SG/JP] Tencent Cloud VPS | New users: 2GB $10.08, 4GB $28.80 first year | $35 off $70+",
