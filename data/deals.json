@@ -1,7 +1,42 @@
 {
-  "updated_at": "2027-01-01T14:38:29.071975+00:00",
-  "count": 23,
+  "updated_at": "2027-01-01T23:19:57.377566+00:00",
+  "count": 26,
   "deals": [
+    {
+      "source": "LowEndTalk",
+      "title": "Servitro - Happy New Year 2027! $100 Giveaway + EPYC/Ryzen KVM VPS from $12/year in Frankfurt",
+      "url": "https://lowendtalk.com/discussion/225852/servitro-happy-new-year-2027-100-giveaway-epyc-ryzen-kvm-vps-from-12-year-in-frankfurt",
+      "price": 100.0,
+      "price_text": "$100",
+      "kind": "vps",
+      "specs": [],
+      "published": "2027-01-01T20:14:20+00:00",
+      "snippet": "Hello LET users, Happy New Year 2027! 🎉 To celebrate, we're giving away $100, split among 10 lucky winners ($10 each). To participate, simply comment anything on this post. Winners will be announced on 1st February. Good luck! One entry per person. Winners will be contacted here on LET and paid via "
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "2GHz.net | 4GB KVM VPS | $1.99/month recurring | 32GB SSD | Dedicated IPv4 | USA",
+      "url": "https://lowendtalk.com/discussion/225842/2ghz-net-4gb-kvm-vps-1-99-month-recurring-32gb-ssd-dedicated-ipv4-usa",
+      "price": 1.99,
+      "price_text": "$1.99/month",
+      "kind": "vps",
+      "specs": [
+        "1 vCPU"
+      ],
+      "published": "2027-01-01T17:22:17+00:00",
+      "snippet": "Hi LowEndTalk! I'm Adam, owner of 2GHz.net. We started as a colocation provider in 2023 and are now expanding into VPS hosting. We own and operate our hardware and network infrastructure in Massachusetts. We're excited to introduce our first offer to the LowEndTalk community! KVM VPS Small — $1.99/m"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "linveo.com - Intel KVM VPS with 4GB RAM and NVMe disk from $2.81/month - Ohio and Texas",
+      "url": "https://lowendtalk.com/discussion/225840/linveo-com-intel-kvm-vps-with-4gb-ram-and-nvme-disk-from-2-81-month-ohio-and-texas",
+      "price": 2.81,
+      "price_text": "from $2.81",
+      "kind": "vps",
+      "specs": [],
+      "published": "2027-01-01T16:21:39+00:00",
+      "snippet": "Happy New Year and welcome to the Linveo 2027 Intel sales thread! In 2026, we battled difficult hardware prices, but managed to eliminate all of the Intel E5v4 processors. All nodes feature Intel Xeon Gold 6140 processors. Both locations feature 10 Gigabit connections and NVMe SSDs. We offer 7 backu"
+    },
     {
       "source": "LowEndBox",
       "title": "[GIVEAWAY] Let’s Win Some Great Prizes from RackNerd – Mini PC, Headphones, Mice, and More! Get a 1GB VPS for Only $21.99/YEAR!",
