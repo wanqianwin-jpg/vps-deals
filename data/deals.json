@@ -1,7 +1,21 @@
 {
-  "updated_at": "2027-01-02T05:10:27.610157+00:00",
-  "count": 25,
+  "updated_at": "2027-01-02T13:10:49.843060+00:00",
+  "count": 26,
   "deals": [
+    {
+      "source": "NodeSeek",
+      "title": "【出鸡】 两台云悠⠀带价来⠀",
+      "url": "https://www.nodeseek.com/post-1175859-1",
+      "price": null,
+      "price_text": null,
+      "kind": "other",
+      "specs": [
+        "2GB流量",
+        "8GB流量"
+      ],
+      "published": "2027-01-02T13:08:06+00:00",
+      "snippet": "洛杉矶C.PreCVM-Plus24.99块/月昨天刚开就跑了nq和tq，剩497.2GB流量⠀洛杉矶C.Std.T-Plus24.99块/月剩682.8GB流量⠀"
+    },
     {
       "source": "LowEndTalk",
       "title": "Servitro - Happy New Year 2027! $100 Giveaway + EPYC/Ryzen KVM VPS from $12/year in Frankfurt",
@@ -156,17 +170,6 @@
     },
     {
       "source": "LowEndTalk",
-      "title": "VPS.TC | Istanbul, Frankfurt, New York | NVMe KVM VPS from $2.79/mo or $26.78/yr | 20TB traffic",
-      "url": "https://lowendtalk.com/discussion/225586/vps-tc-istanbul-frankfurt-new-york-nvme-kvm-vps-from-2-79-mo-or-26-78-yr-20tb-traffic",
-      "price": 2.79,
-      "price_text": "from $2.79",
-      "kind": "vps",
-      "specs": [],
-      "published": "2026-12-26T20:06:31+00:00",
-      "snippet": "Hi LET, This is our first offer here, so a short introduction. VPS.TC is the hosting brand on Delaware, USA, with a support office in Istanbul. Istanbul is our main location. We also have servers in New York, and Frankfurt opened this month. The plans and prices are the same in all three locations. "
-    },
-    {
-      "source": "LowEndTalk",
       "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
       "url": "https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups",
       "price": 29.38,
@@ -252,6 +255,19 @@
       "specs": [],
       "published": "2026-12-22T13:39:09+00:00",
       "snippet": "Hey LET, This is Godlike.host. We do VPS and game server hosting, operated by Godlike Digital Solutions SRL (Romania). 🎟 Code: LEB50 Half off your first payment, whatever term you choose: monthly, yearly or longer. One use per customer. Renewals at regular price. All prices are monthly, in USD. 👉 Or"
+    },
+    {
+      "source": "LowEndTalk",
+      "title": "Host Mayo | KVM VPS USA & NL | 1Gbit Unmetered or 10Gbps | 20% Off Recurring | From $4/mo",
+      "url": "https://lowendtalk.com/discussion/225359/host-mayo-kvm-vps-usa-nl-1gbit-unmetered-or-10gbps-20-off-recurring-from-4-mo",
+      "price": 4.0,
+      "price_text": "From $4",
+      "kind": "vps",
+      "specs": [
+        "10Gbps"
+      ],
+      "published": "2026-12-22T11:46:39+00:00",
+      "snippet": "Host Mayo offers KVM VPS hosting with unmetered bandwidth in Kansas, Utah and the Netherlands, plus 10Gbps VPS in Kansas. All plans come with RAID-10 SSD storage, full root access and instant setup. Coupon: lifetime - 20% off, recurring on every renewal. All prices are in USD, billed monthly, with n"
     },
     {
       "source": "LowEndTalk",
